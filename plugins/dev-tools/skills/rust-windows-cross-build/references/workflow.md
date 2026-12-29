@@ -22,7 +22,8 @@ Use the lowest validation tier that answers the release question:
 
 ## Preflight
 
-Inspect before installing or changing anything:
+Check the relevant host, target and tools before setup. Only guest automation
+needs `prlctl`.
 
 ```bash
 uname -m
@@ -55,37 +56,17 @@ actually requires.
 
 ## Build on macOS
 
-Run the repository's own checks first. For a conventional workspace, a useful
-fallback is:
+Use the project's checks and build route. For a conventional Cargo workspace
+without a build command, resolve `scripts/cross-build.sh` beside SKILL.md
+and run its absolute path with the Cargo workspace as the working directory.
+Pass `--compile-tests` to compile Windows test binaries without running them.
+The default release output is under `target/x86_64-pc-windows-msvc/release/`.
 
-```bash
-cargo test --workspace --all-targets
-cargo xwin build --workspace --release --target x86_64-pc-windows-msvc
-```
+From the skill directory, `python scripts/check_pe.py FILE...` checks AMD64
+PE32+ headers. Pass absolute paths for the executable and its in-process
+DLLs. A header check leaves runtime loading and behaviour unverified.
 
-When Windows test targets compile cleanly, build them without pretending they
-ran on macOS:
-
-```bash
-cargo xwin test --workspace --no-run --target x86_64-pc-windows-msvc
-```
-
-The normal output root is:
-
-```text
-target/x86_64-pc-windows-msvc/release/
-```
-
-Inspect the final `.exe` and `.dll` files with what is already installed:
-
-```bash
-file target/x86_64-pc-windows-msvc/release/<app>.exe
-llvm-readobj --file-headers target/x86_64-pc-windows-msvc/release/<app>.exe
-```
-
-`file` should identify a PE32+ x86-64 Windows executable. Use `llvm-readobj`
-only when available. Record a SHA-256 hash for the exact package sent to the
-guest:
+Record a SHA-256 hash for the exact package sent to the guest.
 
 ```bash
 shasum -a 256 <artifact-or-archive>
@@ -136,17 +117,12 @@ fragile quoted command. Do not place passwords on the command line.
 
 ## When the guest is not enough
 
-Require a native Windows x64 CI job for kernel drivers, custom services with
+Use native Windows x64 evidence for claims about kernel drivers, custom services with
 architecture-specific binaries, anti-cheat, CPU feature detection, hand-written
 assembly, JIT or SIMD correctness, native plug-in ecosystems, low-level
 installer custom actions, hardware integration, or x64 performance claims.
 Parallels also has graphics and nested-virtualization limits, so do not use it to
 certify those paths.
-
-For ordinary Rust GUI, CLI, HTTP, database, filesystem, registry, notification,
-clipboard, tray, or WebView applications, the guest is a strong day-to-day
-Windows compatibility check. Report the environment honestly rather than
-turning that confidence into a guarantee.
 
 ## Primary references
 

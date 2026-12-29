@@ -1,0 +1,6 @@
+interface:
+  display_name: "Teaching and Assessment"
+  short_description: "Align lessons, handouts, rubrics and feedback"
+  default_prompt: "Use $teaching-and-assessment to check whether this assignment lets students demonstrate every outcome the rubric rewards."
+policy:
+  allow_implicit_invocation: false

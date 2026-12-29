@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""Sync the top-level skills/ directory used by Hermes taps."""
+"""Mirror the default skills to the top-level Hermes tap."""
 
 from __future__ import annotations
 
 import argparse
 import shutil
 from pathlib import Path
+
+if __package__:
+    from .package_plugins import OPTIONAL_PLUGINS
+else:
+    from package_plugins import OPTIONAL_PLUGINS
 
 
 EXCLUDE_DIRS = {"__pycache__"}
@@ -18,13 +23,13 @@ def main() -> None:
     parser.add_argument(
         "--check",
         action="store_true",
-        help="check that skills/ matches plugin skills without writing files",
+        help="check that skills/ matches the default skills without writing files",
     )
     args = parser.parse_args()
 
     plugins_root = Path(args.plugins_root)
     skills_root = Path(args.skills_root)
-    plugin_skills = collect_plugin_skills(plugins_root)
+    plugin_skills = default_skills(collect_plugin_skills(plugins_root))
 
     if args.check:
         errors = check_mirror(plugin_skills, skills_root)
@@ -38,6 +43,10 @@ def main() -> None:
 
     rebuild_mirror(plugin_skills, skills_root)
     print(f"Synced {len(plugin_skills)} skills into {skills_root}")
+
+
+def default_skills(skills: dict[str, Path]) -> dict[str, Path]:
+    return {name: path for name, path in skills.items() if path.parent.parent.name not in OPTIONAL_PLUGINS}
 
 
 def collect_plugin_skills(plugins_root: Path) -> dict[str, Path]:
@@ -63,19 +72,20 @@ def collect_plugin_skills(plugins_root: Path) -> dict[str, Path]:
 def check_mirror(plugin_skills: dict[str, Path], skills_root: Path) -> list[str]:
     errors: list[str] = []
     if not skills_root.is_dir():
-        errors.append("missing skills/ directory")
-        return errors
+        errors.append("missing skills/ directory for Hermes tap")
 
     for name, source_dir in sorted(plugin_skills.items()):
         mirror_dir = skills_root / name
         if not mirror_dir.is_dir():
-            errors.append(f"missing skills/{name}")
+            errors.append(f"skills/{name} is missing for Hermes tap")
         elif not directories_match(source_dir, mirror_dir):
-            errors.append(f"skills/{name} does not match {source_dir}")
+            if source_dir.is_relative_to(skills_root.parent):
+                source_dir = source_dir.relative_to(skills_root.parent)
+            errors.append(f"skills/{name} does not match {source_dir.as_posix()}")
 
-    for mirror_dir in sorted(path for path in skills_root.iterdir() if path.is_dir()):
+    for mirror_dir in sorted(skills_root.glob("*/")):
         if mirror_dir.name not in plugin_skills:
-            errors.append(f"skills/{mirror_dir.name} has no matching plugin skill")
+            errors.append(f"skills/{mirror_dir.name} is not in the default set")
 
     return errors
 

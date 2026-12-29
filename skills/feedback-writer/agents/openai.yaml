@@ -1,4 +1,0 @@
-interface:
-  display_name: "Feedback Writer"
-  short_description: "Write specific, actionable student feedback."
-  default_prompt: "Use $feedback-writer to write clear, useful feedback tied to this student work, the task, and any rubric."

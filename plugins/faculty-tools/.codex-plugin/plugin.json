@@ -1,26 +1,26 @@
 {
   "name": "faculty-tools",
-  "version": "0.9.1",
-  "description": "Daily university faculty skills for teaching, feedback, student communication, meetings, and light academic-service writing.",
+  "version": "0.10.0",
+  "description": "Align teaching activities, handouts, rubrics and student feedback with learning outcomes.",
   "author": {
     "name": "jxpeng98",
     "url": "https://github.com/jxpeng98"
   },
   "repository": "https://github.com/jxpeng98/skills",
   "license": "MIT",
-  "keywords": ["skills", "faculty", "teaching", "university", "students"],
+  "keywords": ["skills", "faculty", "teaching", "university", "assessment", "rubrics"],
   "skills": "./skills/",
   "interface": {
     "displayName": "Faculty Tools",
-    "shortDescription": "Daily teaching, feedback, student, and faculty-service helpers.",
-    "longDescription": "Reusable skills for university faculty and students working on courses, assignments, feedback, professional email, meetings, and light academic-service writing without replacing academic judgment.",
+    "shortDescription": "Lesson planning, student handouts and assessment.",
+    "longDescription": "Plan lessons within a time budget, check whether assignments elicit the work their rubrics reward and give evidence-based feedback.",
     "developerName": "jxpeng98",
     "category": "Education",
     "capabilities": ["Read", "Write"],
     "defaultPrompt": [
-      "Plan this week's seminar.",
-      "Turn this assignment idea into a clear brief and rubric.",
-      "Help me write constructive feedback on this student draft."
+      "Plan a seminar around these outcomes.",
+      "Audit the rubric against the assignment brief.",
+      "Revise this student feedback while preserving my advice."
     ]
   }
 }

@@ -1,30 +1,26 @@
 {
   "name": "dev-tools",
-  "version": "0.9.1",
-  "description": "Developer skills for debugging, change review, cross-builds, repository boundaries, release readiness, and App Store releases.",
+  "version": "0.10.0",
+  "description": "Prepare Apple app releases and cross-build Rust for Windows on Apple Silicon.",
   "author": {
     "name": "jxpeng98",
     "url": "https://github.com/jxpeng98"
   },
   "repository": "https://github.com/jxpeng98/skills",
   "license": "MIT",
-  "keywords": ["skills", "development", "debugging", "code-review", "rust", "windows", "repository", "release", "ios", "macos", "testflight", "app-store"],
+  "keywords": ["skills", "development", "rust", "windows", "ios", "macos", "testflight", "app-store"],
   "skills": "./skills/",
   "interface": {
     "displayName": "Dev Tools",
-    "shortDescription": "Debugging, review, builds, and App Store releases.",
-    "longDescription": "Reusable development skills for root-cause debugging, focused change review, Apple Silicon Rust-to-Windows workflows, repository boundaries, release checks, and Apple-platform preparation, TestFlight distribution, App Review, and release.",
+    "shortDescription": "App Store releases and Rust cross-builds for Windows.",
+    "longDescription": "Manage App Store Connect and TestFlight releases, verify Windows x64 packages built on macOS and test them in Parallels.",
     "developerName": "jxpeng98",
     "category": "Developer Tools",
     "capabilities": ["Read", "Write"],
     "defaultPrompt": [
-      "Find the root cause of this failing test.",
-      "Review this diff against the requested behavior.",
-      "Cross-build this Rust app for Windows x64 and test it in Parallels.",
-      "Review this repo against DEVELOPMENT.md.",
-      "Check whether this plugin is ready to publish.",
-      "Prepare this Apple app for the requested TestFlight or App Store release stage.",
-      "Find boundary violations in these changes."
+      "Prepare this Apple app for the requested TestFlight stage.",
+      "Check review status through the App Store Connect API.",
+      "Build this Rust app for Windows x64 and verify it in Parallels."
     ]
   }
 }

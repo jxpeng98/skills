@@ -10,7 +10,7 @@ import unittest
 
 
 CLIENT = (Path(__file__).resolve().parents[1] / "plugins/dev-tools/skills"
-          / "app-store-connect-api/scripts/request.mjs")
+          / "app-store-release/scripts/request.mjs")
 
 # Runs before the actual CLI, so even a failed assertion stays offline.
 MOCK = """

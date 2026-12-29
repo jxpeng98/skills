@@ -1,4 +1,0 @@
-interface:
-  display_name: "Decide Between Options"
-  short_description: "Compare options and recommend one clearly."
-  default_prompt: "Use $decide-between-options to compare these options in plain language, recommend one, and explain the main tradeoffs."

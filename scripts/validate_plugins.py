@@ -9,10 +9,17 @@ import re
 from pathlib import Path
 
 
+if __package__:
+    from .package_plugins import validate_package_links
+    from .sync_hermes_tap import check_mirror, default_skills
+else:
+    from package_plugins import validate_package_links
+    from sync_hermes_tap import check_mirror, default_skills
+
+
 SEMVER_RE = re.compile(r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$")
-NAME_RE = re.compile(r"^[a-z0-9-]+$")
+NAME_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 DISALLOWED_PLUGIN_NAMES = {"research-tools"}
-EXCLUDE_DIRS = {"__pycache__"}
 ALLOWED_FRONTMATTER_KEYS = {"name", "description"}
 ROUTING_CASE_FIELDS = {"direct", "paraphrase", "adjacent_negative"}
 
@@ -20,6 +27,7 @@ ROUTING_CASE_FIELDS = {"direct", "paraphrase", "adjacent_negative"}
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--plugins-root", default="plugins")
+    parser.add_argument("--tag", help="require every plugin version to match this release tag")
     args = parser.parse_args()
 
     root = Path(args.plugins_root)
@@ -30,12 +38,14 @@ def main() -> None:
     else:
         for plugin_dir in sorted(path for path in root.iterdir() if path.is_dir()):
             validate_plugin(plugin_dir, errors)
-        validate_synchronized_plugin_versions(root, errors)
+        validate_synchronized_plugin_versions(root, errors, args.tag)
         skills = collect_plugin_skills(Path("."), root, errors)
         validate_hermes_tap(Path("."), root, errors, skills)
         validate_skill_routing_cases(Path("evals/skill-routing.json"), skills, errors)
 
     validate_repository_boundaries(Path("."), errors)
+    for skill in sorted(Path(".agents/skills").glob("*/")):
+        validate_skill(skill, errors, helper_root=Path("."))
 
     if errors:
         print("Plugin validation failed:")
@@ -58,6 +68,11 @@ def validate_plugin(plugin_dir: Path, errors: list[str]) -> None:
     antigravity = load_json(plugin_dir / "plugin.json", errors)
     skillsplace = load_json(plugin_dir / "skillsplace.json", errors)
 
+    for label, payload in (("skillsplace.json", skillsplace), ("plugin.json", antigravity)):
+        version = payload.get("version") if payload is not None else None
+        if payload is not None and (not isinstance(version, str) or not SEMVER_RE.fullmatch(version)):
+            errors.append(f"{plugin_dir}/{label} must include strict semver version")
+
     if codex is not None:
         validate_common_manifest(codex, name, plugin_dir / ".codex-plugin" / "plugin.json", errors)
         if codex.get("skills") != "./skills/":
@@ -71,12 +86,12 @@ def validate_plugin(plugin_dir: Path, errors: list[str]) -> None:
 
     versions = {
         payload.get("version")
-        for payload in (codex, claude, skillsplace)
+        for payload in (codex, claude, antigravity, skillsplace)
         if payload is not None and isinstance(payload.get("version"), str)
     }
     if len(versions) > 1:
         errors.append(
-            f"{plugin_dir} versions must match across Codex, Claude, and skillsplace manifests"
+            f"{plugin_dir} versions must match across Codex, Claude, Antigravity, and skillsplace manifests"
         )
 
     skills_dir = plugin_dir / "skills"
@@ -110,6 +125,7 @@ def validate_common_manifest(
 def validate_synchronized_plugin_versions(
     plugins_root: Path,
     errors: list[str],
+    tag: str | None = None,
 ) -> None:
     """Require one version across all bundled plugins."""
 
@@ -129,9 +145,15 @@ def validate_synchronized_plugin_versions(
     if len(set(versions.values())) > 1:
         summary = ", ".join(f"{name}={version}" for name, version in versions.items())
         errors.append(f"plugin versions must be synchronized: {summary}")
+    if tag is not None:
+        if not tag.startswith("v") or not SEMVER_RE.fullmatch(tag[1:]):
+            errors.append(f"expected a vX.Y.Z release tag, got {tag!r}")
+        for name, version in versions.items():
+            if tag != f"v{version}":
+                errors.append(f"{name} version {version} disagrees with release tag {tag}")
 
 
-def validate_skill(skill_dir: Path, errors: list[str]) -> None:
+def validate_skill(skill_dir: Path, errors: list[str], *, helper_root: Path | None = None) -> None:
     skill_md = skill_dir / "SKILL.md"
     if not skill_md.is_file():
         errors.append(f"{skill_dir} is missing SKILL.md")
@@ -162,7 +184,7 @@ def validate_skill(skill_dir: Path, errors: list[str]) -> None:
         errors.append(f"{skill_md} must include a non-empty description")
 
     validate_openai_yaml(skill_dir, name if isinstance(name, str) else skill_dir.name, errors)
-    validate_references(skill_dir, text, errors)
+    validate_references(skill_dir, text, errors, helper_root=helper_root)
 
 
 def validate_openai_yaml(
@@ -213,7 +235,9 @@ def validate_openai_yaml(
         )
 
 
-def validate_references(skill_dir: Path, skill_text: str, errors: list[str]) -> None:
+def validate_references(
+    skill_dir: Path, skill_text: str, errors: list[str], *, helper_root: Path | None = None,
+) -> None:
     referenced = set(
         re.findall(r"`(references/[A-Za-z0-9._/-]+\.md)`", skill_text)
     )
@@ -229,6 +253,14 @@ def validate_references(skill_dir: Path, skill_text: str, errors: list[str]) -> 
             if relative not in referenced:
                 errors.append(f"{path} is not routed from SKILL.md")
 
+    documents = [(skill_dir / "SKILL.md", skill_text)]
+    documents.extend((p, p.read_text(encoding="utf-8")) for p in references_dir.rglob("*.md"))
+    for source, content in documents:
+        for helper in set(re.findall(r"(?<![\w/])scripts/[\w./-]+\.(?:py|mjs|sh)\b", content)):
+            base = helper_root or skill_dir
+            if ".." in Path(helper).parts or not (base / helper).is_file():
+                errors.append(f"{source} invokes missing helper {helper}")
+
 
 def validate_hermes_tap(
     root: Path,
@@ -240,25 +272,7 @@ def validate_hermes_tap(
 
     if skills is None:
         skills = collect_plugin_skills(root, plugins_root, errors)
-    hermes_root = root / "skills"
-
-    if not hermes_root.is_dir():
-        errors.append("missing skills/ directory for Hermes tap")
-
-    for name, source_dir in sorted(skills.items()):
-        mirror_dir = hermes_root / name
-        if not mirror_dir.is_dir():
-            errors.append(f"skills/{name} is missing for Hermes tap")
-            continue
-        if not directories_match(source_dir, mirror_dir):
-            errors.append(
-                f"skills/{name} does not match {relative_path(source_dir, root)}"
-            )
-
-    if hermes_root.is_dir():
-        for mirror_dir in sorted(path for path in hermes_root.iterdir() if path.is_dir()):
-            if mirror_dir.name not in skills:
-                errors.append(f"skills/{mirror_dir.name} has no matching plugin skill")
+    errors.extend(check_mirror(default_skills(skills), root / "skills"))
 
 
 def validate_skill_routing_cases(
@@ -323,6 +337,8 @@ def validate_skill_routing_cases(
             errors.append(f"{label} available_skills must list known skills")
         elif case.get("expected_skill") not in available:
             errors.append(f"{label} expected_skill must be available in this scenario")
+        if "expected_full_skill" in case and case["expected_full_skill"] not in skills:
+            errors.append(f"{label} expected_full_skill must name a known skill")
         prompt = case.get("prompt")
         if not isinstance(prompt, str) or not prompt.strip():
             errors.append(f"{label} prompt must be a non-empty string")
@@ -354,27 +370,6 @@ def collect_plugin_skills(
             continue
         skills[skill_dir.name] = skill_dir
     return skills
-
-
-def directories_match(left: Path, right: Path) -> bool:
-    left_files = set(iter_relative_files(left))
-    right_files = set(iter_relative_files(right))
-    if left_files != right_files:
-        return False
-    return all(
-        (left / path).read_bytes() == (right / path).read_bytes()
-        for path in left_files
-    )
-
-
-def iter_relative_files(root: Path) -> list[Path]:
-    files: list[Path] = []
-    for path in root.rglob("*"):
-        if any(part in EXCLUDE_DIRS for part in path.parts):
-            continue
-        if path.is_file():
-            files.append(path.relative_to(root))
-    return sorted(files)
 
 
 def relative_path(path: Path, root: Path) -> str:
@@ -416,17 +411,22 @@ def load_json(path: Path, errors: list[str]) -> dict[str, object] | None:
 
 
 def validate_repository_boundaries(root: Path, errors: list[str]) -> None:
-    forbidden = {
-        ".agents/plugins/marketplace.json",
-        ".claude-plugin/marketplace.json",
-        "marketplace.json",
-    }
-    for path in root.rglob("*"):
-        if not path.is_file():
-            continue
-        normalized = path.as_posix().lstrip("./")
-        if normalized in forbidden or normalized.endswith("/marketplace.json"):
-            errors.append(f"marketplace catalog file belongs in skillsplace: {normalized}")
+    for path in root.rglob("marketplace.json"):
+        if path.is_file() and ".git" not in path.relative_to(root).parts:
+            errors.append(f"marketplace catalog file belongs in skillsplace: {path.relative_to(root)}")
+    for plugin in (root / "plugins").glob("*/"):
+        try:
+            validate_package_links(plugin)
+        except ValueError as exc:
+            errors.append(str(exc))
+    for path in (root / "plugins").rglob("*"):
+        parts = path.relative_to(root / "plugins").parts
+        if path.is_file():
+            if path.suffix.lower() in {".p8", ".p12", ".pfx", ".mobileprovision"} or path.name == ".env":
+                errors.append(f"private configuration in plugin: {path}")
+            if path.name == "plugin.json" and path.parent.name in {".codex-plugin", ".claude-plugin"}:
+                if len(parts) != 3:
+                    errors.append(f"misplaced platform manifest: {path}")
 
 
 if __name__ == "__main__":

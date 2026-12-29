@@ -1,8 +1,8 @@
 {
   "name": "Writing Tools",
   "slug": "writing-tools",
-  "version": "0.9.1",
-  "description": "Writing skills for clarity, tone, humanization, general writing polish, academic writing coaching, protected-fact preservation, and summarization.",
+  "version": "0.10.0",
+  "description": "Improve paragraph flow, UI instructions and evidence reporting in Chinese and English.",
   "manifest": ".codex-plugin/plugin.json",
   "category": {
     "codex": "Writing",
@@ -13,9 +13,7 @@
     "editing",
     "humanizer",
     "academic-writing",
-    "writing-coach",
-    "summarization",
-    "university-writing"
+    "writing-coach"
   ],
   "platforms": {
     "codex": true,

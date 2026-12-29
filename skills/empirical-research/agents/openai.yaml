@@ -1,0 +1,4 @@
+interface:
+  display_name: "Empirical Research"
+  short_description: "Evaluate proposals against measurable project goals"
+  default_prompt: "Use $empirical-research to compare this trial with our baseline, check for regressions and recommend whether to adopt the change."

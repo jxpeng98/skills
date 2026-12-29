@@ -1,4 +1,4 @@
 interface:
   display_name: "Humanizer"
-  short_description: "Make a draft sound natural in the writer's own voice."
-  default_prompt: "Use $humanizer to polish this draft for its intended readers, keeping my voice and making the reasoning easy to follow."
+  short_description: "Polish Chinese and English without changing claims"
+  default_prompt: "Use $humanizer to improve the flow of this draft while preserving conditions, evidence and uncertainty."

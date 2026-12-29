@@ -1,8 +1,8 @@
 {
   "name": "Faculty Tools",
   "slug": "faculty-tools",
-  "version": "0.9.1",
-  "description": "Daily university faculty skills for teaching, feedback, student communication, meetings, and light academic-service writing.",
+  "version": "0.10.0",
+  "description": "Align teaching activities, handouts, rubrics and student feedback with learning outcomes.",
   "manifest": ".codex-plugin/plugin.json",
   "category": {
     "codex": "Education",
@@ -12,7 +12,8 @@
     "faculty",
     "teaching",
     "university",
-    "students"
+    "assessment",
+    "rubrics"
   ],
   "platforms": {
     "codex": true,

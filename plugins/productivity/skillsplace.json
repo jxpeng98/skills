@@ -1,8 +1,8 @@
 {
   "name": "Productivity",
   "slug": "productivity",
-  "version": "0.9.1",
-  "description": "Productivity skills for planning, critique, decisions, commits, and pull requests.",
+  "version": "0.10.0",
+  "description": "Define acceptance criteria and test proposed changes against project goals and evidence.",
   "manifest": ".codex-plugin/plugin.json",
   "category": {
     "codex": "Productivity",
@@ -10,8 +10,9 @@
   },
   "tags": [
     "productivity",
-    "planning",
-    "review"
+    "decision-making",
+    "experiments",
+    "benchmarks"
   ],
   "platforms": {
     "codex": true,

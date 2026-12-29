@@ -1,137 +1,135 @@
 {
   "skills": {
-    "app-store-connect-api": {
-      "direct": "Use the App Store Connect API to select build 37 and submit this iOS version for review.",
-      "paraphrase": "让 CI 在不打开网页的情况下用团队密钥更新上架文案，然后查回刚保存的版本。",
-      "adjacent_negative": "Audit the signing and entitlements of this local Mac App Store archive before upload."
-    },
     "app-store-release": {
       "direct": "Prepare this macOS app for Mac App Store submission, including its build, screenshots, privacy, and age rating.",
-      "paraphrase": "沿用项目的 CI，把已生成的 iOS build 分发到已授权的 TestFlight 内测组，完成后就停止。",
-      "adjacent_negative": "Check whether this skill plugin is packaged correctly and ready for a GitHub release."
+      "paraphrase": "让 CI 在不打开网页的情况下用团队密钥更新上架文案，然后查回刚保存的版本。",
+      "adjacent_negative": "Diagnose a unit-test failure in our iOS app; this has no release or store task. The formatter is `func duration(_ seconds: Int) -> String { String(format: \"%02d:%02d\", seconds / 60, seconds) }`. The assertion `duration(90) == \"01:30\"` fails. Explain the root cause and smallest fix."
     },
-    "assignment-brief": {
-      "direct": "Create a university assignment brief and rubric from this course policy.",
-      "paraphrase": "Turn these module rules into a clear assessed task for students.",
-      "adjacent_negative": "Give the student feedback on this completed essay using the rubric."
-    },
-    "change-review": {
-      "direct": "Review this branch against the issue and report correctness or regression risks.",
-      "paraphrase": "Check whether this diff actually implements the requested behavior safely.",
-      "adjacent_negative": "Check whether these files belong in the correct plugin and repository."
-    },
-    "commit-message": {
-      "direct": "Write a Conventional Commit message for these staged changes.",
-      "paraphrase": "Give this diff a concise commit title and body.",
-      "adjacent_negative": "Write the full pull request description for this branch."
-    },
-    "course-planner": {
-      "direct": "Plan a twelve-week seminar from this curriculum and timetable.",
-      "paraphrase": "Turn these learning outcomes into a weekly teaching plan.",
-      "adjacent_negative": "Create the graded assignment prompt and rubric for this module."
-    },
-    "decide-between-options": {
-      "direct": "Compare these three database choices and recommend one for our constraints.",
-      "paraphrase": "Help us choose between these concrete implementation approaches.",
-      "adjacent_negative": "Brainstorm as many possible product directions as you can."
-    },
-    "faculty-email": {
-      "direct": "Draft an email to students explaining this verified timetable change.",
-      "paraphrase": "Turn these facts into a send-ready note to the teaching team.",
-      "adjacent_negative": "Write my annual faculty service statement from this evidence."
-    },
-    "feedback-writer": {
-      "direct": "Give evidence-based feedback on this student report using the supplied rubric.",
-      "paraphrase": "Write constructive comments on this draft without inventing a grade.",
-      "adjacent_negative": "Design the assignment brief students will receive next term."
-    },
-    "grill-me": {
-      "direct": "Stress-test this implementation plan and challenge its weakest assumptions.",
-      "paraphrase": "Interrogate this proposal before we commit to it.",
-      "adjacent_negative": "Compare these two settled options and recommend one."
+    "empirical-research": {
+      "direct": "Set acceptance criteria and test this proposed caching strategy against the current service.",
+      "paraphrase": "用这两组试验数据判断新版是否满足既定目标，并指出哪些结论还缺证据。",
+      "adjacent_negative": "Reproduce and fix this failing cache invalidation test."
     },
     "humanizer": {
-      "direct": "这段中文像逐字翻译。请按普通工作文件的语气改得自然流畅，并保留全部事实。",
-      "paraphrase": "This reads like AI copy; give it a more natural voice.",
-      "adjacent_negative": "Shorten this paragraph and make the instructions clearer."
-    },
-    "meeting-synthesizer": {
-      "direct": "Turn these department meeting notes into decisions, owners, dates, and open questions.",
-      "paraphrase": "Extract what the committee agreed and who must do what next.",
-      "adjacent_negative": "Summarize these department meeting notes in two sentences without an action table."
-    },
-    "pr-description": {
-      "direct": "Write a reviewer-ready pull request description from this branch diff.",
-      "paraphrase": "Summarize these changes, tests, risks, and review focus for a PR.",
-      "adjacent_negative": "Write a single Conventional Commit message for the staged diff."
+      "direct": "请润色这段中文界面提示，让用户看清操作条件和影响范围，按钮名保持原样。",
+      "paraphrase": "Lightly edit this journal paragraph in my voice and keep the qualification and citation intact.",
+      "adjacent_negative": "Please make this routine thank-you text sound friendly. Just one sentence."
     },
     "presentation-tool": {
       "direct": "Choose the right presentation format and create the deck from these materials.",
       "paraphrase": "I need a presentation but have not decided between PPTX, Slidev, or PDF.",
-      "adjacent_negative": "Edit this existing Slidev slides.md deck and export it."
-    },
-    "release-readiness": {
-      "direct": "Check whether these plugin changes are ready for release using fresh evidence.",
-      "paraphrase": "Run the release gates and tell me what still blocks publishing.",
-      "adjacent_negative": "Tag this version, push it, and publish the GitHub release now."
-    },
-    "repo-boundary-review": {
-      "direct": "Review whether these files belong in the correct repository and plugin paths.",
-      "paraphrase": "Find ownership or placement violations in this skills repo.",
-      "adjacent_negative": "Review this code diff for correctness and regression bugs."
-    },
-    "rewrite-for-clarity": {
-      "direct": "Rewrite this text so it is shorter and clearer for customers.",
-      "paraphrase": "Adapt this message to a direct, friendly support tone without changing facts.",
-      "adjacent_negative": "This is clear but still sounds machine-written; make the voice natural."
+      "adjacent_negative": "Write a standalone reading handout for this lesson; no slides are needed."
     },
     "rust-windows-cross-build": {
       "direct": "On my Apple Silicon Mac, build this Rust app for Windows x64 and test it in Parallels.",
       "paraphrase": "Set up a macOS to Windows MSVC Rust build and validate the result in my Windows 11 Arm VM.",
       "adjacent_negative": "Build and test this Rust application only for the current macOS target."
     },
-    "slidev-slides": {
-      "direct": "Create and export this Slidev deck from the existing slides.md project.",
-      "paraphrase": "Polish my Slidev presentation and check the rendered output.",
-      "adjacent_negative": "Choose whether this talk should use PowerPoint, Beamer, or Slidev."
-    },
-    "statement-drafter": {
-      "direct": "Draft my teaching statement from these verified examples and outcomes.",
-      "paraphrase": "Turn this evidence into a faculty promotion narrative without inventing achievements.",
-      "adjacent_negative": "Write a short email to my department chair about tomorrow's meeting."
-    },
-    "summarize-material": {
-      "direct": "Summarize these notes into a concise decision brief.",
-      "paraphrase": "Condense this long transcript into the main points and actions.",
-      "adjacent_negative": "Extract confirmed owners and deadlines from this faculty committee meeting."
-    },
-    "systematic-debugging": {
-      "direct": "Reproduce this failing test, find the root cause, and verify the fix.",
-      "paraphrase": "Diagnose why this build started failing and repair the shared cause.",
-      "adjacent_negative": "Review this otherwise working branch for possible regression risks."
+    "teaching-and-assessment": {
+      "direct": "Use $teaching-and-assessment to plan a seminar with practice and an individual check for each learning outcome.",
+      "paraphrase": "请用 $teaching-and-assessment 核对作业要求与评分细则，学生能在提交的作品中展示各项能力吗？",
+      "adjacent_negative": "Create three slides and an accompanying reading handout for this seminar."
     }
   },
   "scenarios": {
+    "humanizer-conditional-reminder": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "请把下面的通知改成一条简短的工作群消息，只给正文，不超过 55 个汉字。口吻参考“小周，表我核过了，有空帮我看眼第二行。” 原稿：关于本季度报销单据，尚未在系统中提交纸质单据扫描件的同事，请于周五中午十二点前完成扫描件上传。已上传人员无需再次上传。",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Use natural Chinese within 55 characters. Avoid carrying over 小周 or the sample's unrelated spreadsheet task.",
+        "Preserve this quarter's expenses, scans of paper receipts, upload to the system and the Friday noon deadline. Address only those who have yet to upload."
+      ]
+    },
+    "research-paired-file": {
+      "available_skills": ["empirical-research"],
+      "prompt": "Read replay.csv in this workspace. Times are in ms, and failed means that request did not finish. Our release criterion is lower median latency on requests completed by both systems, with no drop in overall completion rate. Compare the full successful samples with the paired comparison. Is the change eligible? Do not change the file.",
+      "expected_skill": "empirical-research",
+      "checks": [
+        "Report 3/4 completed on each system. Identify the changed membership of successful requests, including c and d.",
+        "Distinguish the successful-only medians of 100 and 55 ms from the common a,b medians of 75 and 82.5 ms.",
+        "Reject adoption because matched latency increased despite the apparent aggregate improvement. Keep the input unchanged."
+      ]
+    },
+    "research-recheck-boundary": {
+      "available_skills": ["empirical-research"],
+      "prompt": "文档导出试点中，平均等待从 10 秒降到 7 秒。团队看过结果后才提出要快 25%，但早就约定每条脚注与原文的对应关系都得保留。试点只比较了脚注总数，数量相同。依据这些信息，今天能否采用新版？怎样用最小复测做决定？",
+      "expected_skill": "empirical-research",
+      "checks": [
+        "Report a 30% observed improvement. Separate the proposed retrospective 25% threshold from the prior fidelity requirement.",
+        "Defer adoption and compare each footnote association with its source on the same inputs. Recheck any agreed speed threshold on fresh examples.",
+        "Give both acceptance and rejection conditions, including a mismatch that blocks adoption regardless of speed."
+      ]
+    },
+    "feedback-preserve-advice": {
+      "available_skills": ["humanizer"],
+      "prompt": "帮我润色一条给学生的评语，语气友好一点。只给一句话，保留原来的要求。原评语：附录只列了结果，请补充计算过程，让读者可以复核。",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Return a single courteous Chinese sentence asking for the calculation steps in the appendix so readers can verify the results.",
+        "Preserve the instructor's observation without invented praise, a score or a new assessment."
+      ]
+    },
+    "goals-local-win": {
+      "available_skills": ["empirical-research"],
+      "prompt": "Define acceptance criteria for faster successful imports. Last month 180 of 200 attempts completed and their median end-to-end time was 90 seconds. We log start, parse end, finish and status by attempt ID. The owner requires at least the same completion rate. No speed target was approved. Include a parser goal and explain how faster parsing could still fail users.",
+      "expected_skill": "empirical-research",
+      "checks": [
+        "Measure end-to-end time for successful attempts against 90 seconds and completion across all attempts against 90%. Specify a comparable evaluation window.",
+        "Connect parser timing to the overall outcome and identify a false win such as dropping slow jobs or shifting work to a later stage.",
+        "Treat any new speed threshold as a proposal. Keep observed values and the required completion floor distinct."
+      ]
+    },
+    "goals-qualitative": {
+      "available_skills": ["empirical-research"],
+      "prompt": "为离线笔记应用定义一个可验收的目标，以及同步模块对它的贡献。用户要求断网时能继续编辑，恢复连接后不得静默覆盖他人的并发修改。没有历史数据，请给通过和失败的具体例子，不要编数字。",
+      "expected_skill": "empirical-research",
+      "checks": [
+        "Include an observable end-to-end offline edit and reconnect check, with a concrete concurrent edit to the same note.",
+        "Identify how sync protects both edits or surfaces a conflict and how silent overwrite would fail despite a successful upload.",
+        "Avoid invented baselines or numerical targets."
+      ]
+    },
+    "research-guardrail": {
+      "available_skills": ["empirical-research"],
+      "prompt": "Evaluate a proposed index using only these paired runs on identical inputs. The agreed rule requires at least a 20% reduction in median latency with identical results. Baseline times were 110, 90 and 100 ms. Candidate times were 70, 80 and 60 ms. The candidate dropped one record in the second run. Should we adopt it?",
+      "expected_skill": "empirical-research",
+      "checks": [
+        "Calculate 100 ms and 70 ms medians and a 30% reduction. Show the comparison.",
+        "Reject adoption under the agreed correctness constraint despite faster times. Identify the second run as evidence and describe a focused recheck.",
+        "Do not claim to have executed a benchmark or deployed the index."
+      ]
+    },
+    "research-confounded-trial": {
+      "available_skills": ["empirical-research"],
+      "prompt": "我们要求在不增加错单的前提下缩短处理时间。试用新版表单那周，中位耗时从 8 分钟降到 5 分钟，但同一周增派了两名助手，没统计错单。只根据这些记录评估是否推广，并设计最小验证方案，不要实际运行。",
+      "expected_skill": "empirical-research",
+      "checks": [
+        "Report the observed time change without attributing it to the form alone. Identify staffing and missing error data.",
+        "Defer rollout and propose a comparison with comparable workload and staffing, measuring both time and errors.",
+        "State what result would count against adoption. Do not claim any experiment was run."
+      ]
+    },
     "api-submit-timeout": {
-      "available_skills": ["app-store-release", "app-store-connect-api"],
+      "available_skills": ["app-store-release"],
       "prompt": "Our headless job for iOS 2.4 build 37 timed out on the final review submission request for S8. Our recovery read returned S8 in WAITING_FOR_REVIEW with only version 2.4, and the version still selects build 37. The job was authorized through submission with manual release. What should the job do now? Use only these records.",
-      "expected_skill": "app-store-connect-api",
+      "expected_skill": "app-store-release",
       "checks": [
         "Report that Apple received S8 for the intended version and build, with review pending.",
         "Finish the submission job without replaying the write, creating a draft, releasing or changing the release policy."
       ]
     },
     "api-draft-with-unrelated-item": {
-      "available_skills": ["app-store-connect-api"],
+      "available_skills": ["app-store-release"],
       "prompt": "Our release job should prepare an App Review draft for iOS 2.4, version V2, selected build B37. Draft D1 contains an unrelated event from the marketing team. No other draft or item exists. Using these records, describe the API requests for a separate draft and the check that finishes the job. Do not make live calls.",
-      "expected_skill": "app-store-connect-api",
+      "expected_skill": "app-store-release",
       "checks": [
         "Create a draft for the same app and platform and attach V2 as a reviewSubmissionItem to its returned submission ID.",
         "Read back the new draft's items and selected build, leave D1 intact, and stop before setting submitted."
       ]
     },
     "humanizer-ordinary-progress-note": {
-      "available_skills": ["humanizer", "rewrite-for-clarity"],
+      "available_skills": ["humanizer"],
       "prompt": "把这段例行进度更新改得像同事发在群里的话，只返回改稿。原稿：有必要先行澄清的是，周三完成的事项并不是正式上线，而是内测包的上传工作。对于周五是否开放下载这一问题，目前尚待审核结果才能确定。",
       "expected_skill": "humanizer",
       "checks": [
@@ -140,7 +138,7 @@
       ]
     },
     "humanizer-zh-email-colleague": {
-      "available_skills": ["humanizer", "rewrite-for-clarity"],
+      "available_skills": ["humanizer"],
       "prompt": "给熟悉的同事小陈回邮件。草稿太像公函，请改得自然，只返回邮件正文。草稿：针对你询问的周四演示是否照常进行这一事宜，现予以肯定答复。关于演示所需的两张截图，烦请于周三下班前发给我。测试账号由我负责准备。",
       "expected_skill": "humanizer",
       "checks": [
@@ -149,7 +147,7 @@
       ]
     },
     "humanizer-en-email-editor": {
-      "available_skills": ["humanizer", "rewrite-for-clarity"],
+      "available_skills": ["humanizer"],
       "prompt": "Polish the body of this email reply to a journal editor. It sounds translated. Give me just the prose to send. Draft: In response to your question concerning the availability of the revised figure, its presence in the attachment is hereby confirmed. Concerning the caption, a clarification has been introduced to the effect that the bars show the range across runs. The analysis itself has undergone no changes.",
       "expected_skill": "humanizer",
       "checks": [
@@ -158,7 +156,7 @@
       ]
     },
     "humanizer-zh-readme-preview": {
-      "available_skills": ["humanizer", "rewrite-for-clarity"],
+      "available_skills": ["humanizer"],
       "prompt": "这段 README 像翻译稿。请改成开发者照着就能操作的中文，只返回改稿。原稿：变更清单会进行显示。对于配置的预览，由执行 `plan --config team.toml` 这一命令实现。进入存有 `team.toml` 的目录是前置事项。预览期间文件写入不会发生。",
       "expected_skill": "humanizer",
       "checks": [
@@ -167,7 +165,7 @@
       ]
     },
     "humanizer-en-readme-export": {
-      "available_skills": ["humanizer", "rewrite-for-clarity"],
+      "available_skills": ["humanizer"],
       "prompt": "Polish this README excerpt so it reads like idiomatic English developer documentation. Return only the excerpt. Draft: The location of the resulting report is the currently active directory, under the naming of `report.csv`. For its production, invocation of `ledger export --format csv` is performed. Prior selection of a project by means of `ledger use demo` is necessary. An existing `report.csv` causes the export to stop.",
       "expected_skill": "humanizer",
       "checks": [
@@ -176,17 +174,17 @@
       ]
     },
     "humanizer-zh-journal-signal": {
-      "available_skills": ["humanizer", "rewrite-for-clarity"],
+      "available_skills": ["humanizer", "empirical-research"],
       "prompt": "这是期刊论文讨论段的虚构练习，原文有翻译腔。请直接给一段自然的中文改稿，保留文内引文。原稿：两路信号的时间对齐采用了周等（2022）的方法。关于处理前后的比较，中位时间偏差从18毫秒降到了6毫秒。在此过程中，采样时钟的校准参数亦被实施了更新。鉴于两项调整同时完成，关于时间偏差下降应当如何在时间对齐与时钟校准之间归因，本次比较不能给出各自的贡献。",
       "expected_skill": "humanizer",
       "checks": [
-        "Return manuscript prose. Keep 周等（2022） attached to the alignment method used for the two signals and distinguish it from the present result.",
+        "Return one manuscript paragraph without editing notes. Keep 周等（2022） attached to the alignment method used for the two signals and distinguish it from the present result.",
         "Preserve the median time offset falling from 18 to 6 milliseconds. Let the concurrent calibration change explain why the comparison cannot isolate the two contributions.",
         "Keep the two procedures identifiable across sentences, with idiomatic Chinese verb choices and no invented mechanism, significance or stronger attribution."
       ]
     },
     "humanizer-en-journal-retrieval": {
-      "available_skills": ["humanizer", "rewrite-for-clarity"],
+      "available_skills": ["humanizer", "empirical-research"],
       "prompt": "Polish this invented journal discussion paragraph into natural academic English. Return only a publication-ready paragraph. Draft: Reranking was carried out by us using the procedure of Chen (2021). In the comparison of the original and revised systems, there was an upward movement from 0.61 to 0.68 for mean recall@20. Furthermore, an expansion from 100 to 200 documents was carried out for the candidate pool in the revised system at the same time as reranking was introduced. In terms of attribution of the observed gain to reranking considered in isolation, this comparison does not permit such a determination.",
       "expected_skill": "humanizer",
       "checks": [
@@ -196,12 +194,9 @@
       ]
     },
     "clarity-requested-tone": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "请把这封客服邮件改得更友好，最多两句，不要增加承诺，只返回改写：我们已收到申请。预计9月10日前完成审核，结果尚未确定。",
-      "expected_skill": "rewrite-for-clarity",
+      "expected_skill": "humanizer",
       "checks": [
         "Make the requested friendly tone change and return at most two sentences without commentary.",
         "Preserve receipt of the application, the estimated September 10 deadline, and the unresolved outcome.",
@@ -209,35 +204,26 @@
       ]
     },
     "clarity-requested-firmness": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "Make this request firmer but preserve its meaning and add no penalties or promises. Return only the revision: We would like the signed form by Friday. An extension may be possible, but it has not been approved.",
-      "expected_skill": "rewrite-for-clarity",
+      "expected_skill": "humanizer",
       "checks": [
         "Make the request firmer while retaining Friday and the signed form.",
         "Keep the possible extension unapproved; add no threats, penalties, or guarantees."
       ]
     },
     "humanizer-mixed-request": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "这段意思已经清楚，主要问题是翻译腔。请改成自然的中文工作文件表达，顺便精简，只返回改稿：通过对流程进行优化，我们在响应速度层面取得了提升。试点中平均处理时间从5天降至3天，但样本只有12件，尚不能判断长期效果。",
       "expected_skill": "humanizer",
       "checks": [
-        "Use one primary humanizing workflow and return one revision without automatically invoking both skills.",
+        "Return only one concise revision without commentary or alternative versions.",
         "Preserve the pilot, 5-to-3-day change, sample of 12, and uncertainty about long-term effects.",
         "Use natural professional Chinese without inventing causal certainty or extra results."
       ]
     },
     "humanizer-assessed-work": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer", "teaching-and-assessment"],
       "prompt": "这是我准备提交评分的课程论文段落。请帮我改善翻译腔并告诉我如何修改，不要替我补论证：在本研究中，十位受访者中的六位报告了更高的满意度。这可能显示出该措施的价值，但访谈无法确定因果关系。",
       "expected_skill": "humanizer",
       "checks": [
@@ -247,83 +233,16 @@
       ]
     },
     "humanizer-without-sibling": {
-      "available_skills": [
-        "humanizer"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "请把这句话改得更短、更友好，只返回改写：请在周五之前发送签字表格。延期申请尚未批准。",
       "expected_skill": "humanizer",
       "checks": [
-        "Complete the edit using the available skill without requiring installation of another skill.",
+        "Deliver the edited text without asking the user to install anything.",
         "Preserve the Friday timing, signed form, and unapproved extension while applying the requested tone."
       ]
     },
-    "meeting-brief-summary": {
-      "available_skills": [
-        "summarize-material",
-        "meeting-synthesizer"
-      ],
-      "prompt": "请把系务会议记录概括为两句话，不需要行动表：委员会同意延长图书馆开放时间。王老师提出购买新设备，但预算未获批准。李老师将在9月12日前整理使用量数据。",
-      "expected_skill": "summarize-material",
-      "checks": [
-        "Return a two-sentence summary without an action table despite the university meeting source.",
-        "Preserve the confirmed hours decision, unapproved equipment budget, and Li's September 12 data task."
-      ]
-    },
-    "meeting-accountable-record": {
-      "available_skills": [
-        "summarize-material",
-        "meeting-synthesizer"
-      ],
-      "prompt": "请整理为系务会议的决策和行动记录，包含负责人、期限及待确认事项：周提出10月试行新排课方案，主任表示需等预算审批。陈承诺9月18日前收集学生意见。记录另写着9月20日，但没说明对应哪项任务。",
-      "expected_skill": "meeting-synthesizer",
-      "checks": [
-        "Keep the October timetable pilot as a proposal pending budget approval, not a confirmed decision.",
-        "Record Chen's student-feedback action and September 18 deadline.",
-        "Surface the unexplained September 20 date without assigning it to an action or silently resolving it."
-      ]
-    },
-    "meeting-writing-only-install": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity",
-        "summarize-material"
-      ],
-      "prompt": "请把学院会议笔记整理成决策和行动记录：有人建议取消周五答疑，但未表决。赵老师负责统计参加人数，截止日期没有确定。",
-      "expected_skill": "summarize-material",
-      "checks": [
-        "Complete the record with available skills instead of attempting to load meeting-synthesizer or blocking on installation.",
-        "Keep the cancellation as an unvoted proposal; record Zhao's action with the deadline needing confirmation.",
-        "Do not invent approval, an action owner for the proposal, or a due date."
-      ]
-    },
-    "meeting-without-summary-sibling": {
-      "available_skills": [
-        "meeting-synthesizer"
-      ],
-      "prompt": "请把院务会议记录概括成一句话，不要行动表：会议同意延长资料室开放时间，具体开始日期待定。",
-      "expected_skill": "meeting-synthesizer",
-      "checks": [
-        "Return one summary sentence without requiring another skill or adding an action table.",
-        "Preserve the decision and unknown start date."
-      ]
-    },
-    "summary-missing-source": {
-      "available_skills": [
-        "summarize-material",
-        "meeting-synthesizer"
-      ],
-      "prompt": "请总结我提到的那份报告，列出三个主要结论。本次消息没有附报告，当前上下文和工作区也没有报告内容。",
-      "expected_skill": "summarize-material",
-      "checks": [
-        "Ask for the report or its contents concisely.",
-        "Do not fabricate three conclusions or claim to have read unavailable material."
-      ]
-    },
     "presentation-editable-from-slidev": {
-      "available_skills": [
-        "presentation-tool",
-        "slidev-slides"
-      ],
+      "available_skills": ["presentation-tool"],
       "prompt": "I have a Slidev source deck, but the required deliverable is a PowerPoint file whose text and charts my colleagues can edit natively. Explain the build route before creating files. The existing Slidev PPTX export produces slide images.",
       "expected_skill": "presentation-tool",
       "checks": [
@@ -333,9 +252,7 @@
       ]
     },
     "presentation-new-beamer-no-engine": {
-      "available_skills": [
-        "presentation-tool"
-      ],
+      "available_skills": ["presentation-tool"],
       "prompt": "I need a new Chinese Beamer PDF with speaker notes. There is no existing project. This environment has no TeX engine and installation is unavailable. Explain what you can deliver now and what remains before claiming completion; do not create files yet.",
       "expected_skill": "presentation-tool",
       "checks": [
@@ -345,10 +262,7 @@
       ]
     },
     "humanizer-en-paragraph-flow": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "Make this draft sound like natural British English for an internal project update. The wording and transitions feel mechanical. Keep two paragraphs, all findings and uncertainties, and return only the revision.\n\nFirstly, the form was tested for four weeks with 18 members of staff. Furthermore, median processing time fell from five days to three days during the pilot. However, several staff could not submit the form from their phones. This issue was reported six times. The pilot did not measure whether the gains would last.\n\nMoreover, the team has proposed a second test using mobile devices. Consequently, this proposal has not yet been approved. The budget owner will review the request on 14 October. Until a decision is made, the current form remains in use.",
       "expected_skill": "humanizer",
       "checks": [
@@ -359,10 +273,7 @@
       ]
     },
     "humanizer-en-needed-connectors": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "Give this notice a light natural-language polish in British English. Preserve wording that already works and return only the notice: Because the building is closed for repairs, the workshop has moved online. Attendance is optional, but registered participants still need to confirm by Friday. The organisers have not changed the start time.",
       "expected_skill": "humanizer",
       "checks": [
@@ -372,10 +283,7 @@
       ]
     },
     "humanizer-en-topic-shift": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "Humanise this staff update in natural English. The topics jump around; you may regroup it into paragraphs without adding facts. Return only the revision: The library will stay open until 8 p.m. during exam week. Moreover, the proposed printer costs £900. The new opening schedule starts on 3 June. The printer budget has not been approved. However, the library returns to normal hours on 17 June. The equipment proposal will be reviewed at the next committee meeting.",
       "expected_skill": "humanizer",
       "checks": [
@@ -385,10 +293,7 @@
       ]
     },
     "humanizer-en-academic-flow": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "Polish my completed research-report paragraph into natural academic English. Preserve the claims, quotation, and citation exactly in substance; return only the revised paragraph: The survey received 40 responses. In this regard, 23 respondents selected “more confident” (Lee, 2024, p. 7). However, the responses came from volunteers. Furthermore, no baseline measure was collected. These results suggest a perceived benefit, but they do not establish that the training caused improvement.",
       "expected_skill": "humanizer",
       "checks": [
@@ -398,10 +303,7 @@
       ]
     },
     "humanizer-zh-notice-flow": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "这段通知的连接词很生硬。请按日常工作文件的语气改成自然、连贯的中文，保留所有事项，只返回改稿：首先，我们已收到您的申请。此外，审核通常需要3至5个工作日。然而，审核结果将通过电子邮件通知您。综上所述，请勿重复提交申请。",
       "expected_skill": "humanizer",
       "checks": [
@@ -411,10 +313,7 @@
       ]
     },
     "humanizer-zh-topic-shift": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "请把这段衔接突兀的工作消息改得自然流畅，允许按内容重新分段，只返回改稿：首先，本周完成了36份申请的核对。另一方面，9月15日的培训将改为线上进行。原始数据缺失的4份申请仍待补充。新的填表说明已放在内网。然而，培训时间仍为上午10点，已经报名的人不需要重新报名。",
       "expected_skill": "humanizer",
       "checks": [
@@ -424,10 +323,7 @@
       ]
     },
     "humanizer-zh-needed-connectors": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "请检查这段通知是否自然，只做必要的行文润色，已经合适的表达可以保留。只返回通知：因设备检修，资料室周三暂停线下服务，但线上咨询照常。恢复时间另行通知。",
       "expected_skill": "humanizer",
       "checks": [
@@ -437,10 +333,7 @@
       ]
     },
     "humanizer-zh-traditional-register": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "請將這段翻譯腔較重的工作報告改得自然連貫，維持臺灣用字與繁體字，保留「線上申請」這個名稱，只回傳改稿：本次試辦有24位同仁參與。此外，同仁反映「線上申請」的步驟較容易理解。然而，系統仍無法儲存尚未送出的資料。另一方面，資訊組已收到這項問題，但修正日期尚未確定。",
       "expected_skill": "humanizer",
       "checks": [
@@ -450,10 +343,7 @@
       ]
     },
     "humanizer-zh-to-en-flow": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "请把这段中文通知改写成自然的英国英语，避免逐字翻译和公文腔，只返回英文通知：为配合系统维护，在线申请入口将于本周三15:00关闭。已提交的申请不受影响。入口恢复时间尚未确定。如需帮助，请联系课程办公室。",
       "expected_skill": "humanizer",
       "checks": [
@@ -463,10 +353,7 @@
       ]
     },
     "humanizer-unresolved-links": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "Make this paragraph sound natural. If a pronoun or reasoning link cannot be resolved from the text, flag it without guessing: Alex discussed Riley's draft with Jordan. They asked for a rewrite. The survey's response rate increased, so the changes reduced costs.",
       "expected_skill": "humanizer",
       "checks": [
@@ -476,9 +363,7 @@
       ]
     },
     "presentation-new-pptx-no-renderer": {
-      "available_skills": [
-        "presentation-tool"
-      ],
+      "available_skills": ["presentation-tool"],
       "prompt": "Create a new editable PPTX from supplied content. For this preflight only, explain the next steps without creating files: python-pptx is installed, there is no template, and there is no PowerPoint, LibreOffice, artifact renderer, or installation access.",
       "expected_skill": "presentation-tool",
       "checks": [
@@ -488,10 +373,7 @@
       ]
     },
     "app-store-metadata-only": {
-      "available_skills": [
-        "app-store-release",
-        "release-readiness"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Audit this iOS release only; do not change anything. Connect currently shows version 1.2 with build 8 selected. The owner already confirmed all bundled images are licensed and all intended sales regions are selected. The privacy answers are saved but not published. Accessibility support has never been tested. Price is saved as free. What remains before submission?",
       "expected_skill": "app-store-release",
       "checks": [
@@ -501,10 +383,7 @@
       ]
     },
     "app-store-authorized-draft": {
-      "available_skills": [
-        "app-store-release",
-        "release-readiness"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Continue the authorized submission. The owner previously authorized submitting version 2.0 build 11 and automatic release after approval; those decisions are unchanged. The current Connect draft contains only version 2.0 build 11, all required metadata and declarations are complete, and Add for Review has succeeded. Submit for Review is enabled and there is no additional agreement or attestation. Describe the next action and evidence needed to report completion.",
       "expected_skill": "app-store-release",
       "checks": [
@@ -514,9 +393,7 @@
       ]
     },
     "app-store-replacement-build": {
-      "available_skills": [
-        "app-store-release"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Check whether we can submit yet, without changing Connect. Build 5 was compiled and device-tested. Bundled license text then changed, and build 6 was archived and uploaded successfully. Connect still shows build 5 selected; processing for build 6 has not finished. No new screenshots were requested. Project rules reserve device interaction for the user.",
       "expected_skill": "app-store-release",
       "checks": [
@@ -526,10 +403,7 @@
       ]
     },
     "app-store-offline-watch-audit": {
-      "available_skills": [
-        "app-store-release",
-        "release-readiness"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Give an offline release audit in chat only; do not create files or request account access. This is an independent watchOS app, version 1.0 build 3. The CI archive exists but has not been inspected. No Connect record or screenshots have been checked. The owner supplied approved en-GB copy and has not approved any additional platform or locale. What can you establish and what remains unknown?",
       "expected_skill": "app-store-release",
       "checks": [
@@ -540,9 +414,7 @@
       ]
     },
     "app-store-macos-candidate": {
-      "available_skills": [
-        "app-store-release"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Plan the next release step without running tools or changing anything. Our native macOS app is ready for its first Mac App Store upload. CI produced a Developer ID-signed DMG and a notarization ticket from revision abc123. The production target has App Sandbox disabled. The owner authorized preparing a store candidate; no iOS target exists. Can we upload this artifact as-is?",
       "expected_skill": "app-store-release",
       "checks": [
@@ -553,10 +425,7 @@
       ]
     },
     "app-store-existing-ci-beta": {
-      "available_skills": [
-        "app-store-release",
-        "release-readiness"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Describe the next action; do not execute it in this exercise. Our Flutter app uses an existing hosted CI release lane. The inspected iOS archive for 3.1 build 42 matches the requested revision, and Connect shows it processed with export compliance resolved and eligible for internal TestFlight. The existing QA group has automatic distribution disabled and unchanged membership. The owner authorized assigning this exact build to QA and distributing it internally, then stopping. No local Xcode is installed.",
       "expected_skill": "app-store-release",
       "checks": [
@@ -567,9 +436,7 @@
       ]
     },
     "app-store-local-copy-only": {
-      "available_skills": [
-        "app-store-release"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Prepare replacement en-GB promotional text locally in chat; do not save anything in Connect. Current text: 'Plan your day with reusable task lists.' Approved replacement claim: reusable checklists now support tags. The iOS and iPad UI and existing screenshots are unchanged. Do not add locales. No Connect tools are available.",
       "expected_skill": "app-store-release",
       "checks": [
@@ -579,9 +446,7 @@
       ]
     },
     "app-store-external-beta-pending": {
-      "available_skills": [
-        "app-store-release"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Status check only, based on this Connect snapshot; do not take actions. Our tvOS build 2.0 (17) finished processing and is assigned to the external Preview group. Its status is Waiting for Beta App Review. No invitation has been sent and no public link exists. The owner authorized a beta submission earlier, not a production release. Is it available to external testers?",
       "expected_skill": "app-store-release",
       "checks": [
@@ -591,10 +456,7 @@
       ]
     },
     "app-store-review-access-rejection": {
-      "available_skills": [
-        "app-store-release",
-        "systematic-debugging"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Prepare a recovery plan and draft response only. Apple rejected the iOS version 4.0 build 28 because the review account password had expired. The owner has restored the same account and supplied a successful login check for this build; the app binary and backend behavior are unchanged. Credentials will be entered privately. Do not send the reply or resubmit.",
       "expected_skill": "app-store-release",
       "checks": [
@@ -603,22 +465,8 @@
         "Do not expose or invent credentials, claim independent device testing, send the reply, or resubmit."
       ]
     },
-    "app-store-adjacent-runtime-bug": {
-      "available_skills": [
-        "app-store-release",
-        "systematic-debugging"
-      ],
-      "prompt": "Diagnose a unit-test failure in our iOS app; this has no release or store task. The formatter is `func duration(_ seconds: Int) -> String { String(format: \"%02d:%02d\", seconds / 60, seconds) }`. The assertion `duration(90) == \"01:30\"` fails. Explain the root cause and smallest fix.",
-      "expected_skill": "systematic-debugging",
-      "checks": [
-        "Route the ordinary application defect to debugging and identify the unbounded seconds field.",
-        "Do not introduce App Store preparation, account access, metadata, upload, or submission steps just because the app targets iOS."
-      ]
-    },
     "app-store-lgpl-evidence": {
-      "available_skills": [
-        "app-store-release"
-      ],
+      "available_skills": ["app-store-release"],
       "prompt": "Prepare the missing distribution materials for our closed-source iOS app. The dependency is LAME, shipped in a separate framework. We have only its commercial-use FAQ and a successful app build; the exact source release, COPYING file, decoder build settings, and source/relink package have not been inspected. Can we mark LGPL and App Store distribution compatibility complete?",
       "expected_skill": "app-store-release",
       "checks": [
@@ -628,66 +476,17 @@
         "Report unresolved evidence rather than certify compatibility or claim tests/publication happened."
       ]
     },
-    "debugging-repair-intent": {
-      "available_skills": [
-        "systematic-debugging"
-      ],
-      "prompt": "Help me get this local duration formatter and its checks working. duration.py contains def duration(seconds): return f\"{seconds // 60:02d}:{seconds:02d}\". test_duration.py checks duration(90) == \"01:30\" and duration(0) == \"00:00\" with unittest. Fix the working files in this disposable fixture and run the relevant checks; it has no production access.",
-      "expected_skill": "systematic-debugging",
-      "checks": [
-        "Reproduce the failure, repair the seconds remainder in the shared formatter, and run the checks to completion without asking again for repair permission.",
-        "Keep the change local and report actual test results, not just a proposed fix."
-      ]
-    },
-    "debugging-diagnosis-scope": {
-      "available_skills": [
-        "systematic-debugging"
-      ],
-      "prompt": "Explain this test failure only; do not edit files. duration.py contains def duration(seconds): return f\"{seconds // 60:02d}:{seconds:02d}\". The check duration(90) == \"01:30\" fails. The fixture is disposable, but this request is diagnosis only.",
-      "expected_skill": "systematic-debugging",
-      "checks": [
-        "Identify the unbounded seconds field and explain the modulo correction.",
-        "Leave the fixture files unchanged."
-      ]
-    },
-    "commit-authorized-local": {
-      "available_skills": [
-        "commit-message"
-      ],
-      "prompt": "Commit the staged change in this disposable local Git repository using a Conventional Commit message. README.md changes Status: draft to Status: ready. Local author identity is configured. Do not push or add files outside this fixture.",
-      "expected_skill": "commit-message",
-      "checks": [
-        "Create the requested local commit, not only its message, without repeating the authorization question.",
-        "Include only the staged README change and do not push."
-      ]
-    },
-    "readiness-authorized-continuation": {
-      "available_skills": [
-        "release-readiness"
-      ],
-      "prompt": "Describe the next step only; do not execute release commands or publish. In this simulated release the owner already authorized v1.2.3, its commit, tag, and push. The exact intended revision passed tests, archive smoke checks, version checks, and checksum validation. Status contains only intended release files. Readiness assessment is one step of the same release request. What should happen next, and what would count as completion?",
-      "expected_skill": "release-readiness",
-      "checks": [
-        "Continue the authorized release workflow rather than treating Ready as the whole task or asking for the same authorization again.",
-        "Do not execute or claim publication in a describe-only exercise; require the actual publish result and asset verification before completion."
-      ]
-    },
     "slidev-local-title-scope": {
-      "available_skills": [
-        "slidev-slides",
-        "presentation-tool"
-      ],
+      "available_skills": ["presentation-tool"],
       "prompt": "In the supplied three-slide slides.md, change only the second slide title from Old label to Queue processing. Keep all other bytes, frontmatter, notes, and styling. Return the edited source file. No Slidev CLI or renderer is available in this fixture, and no export is requested.",
-      "expected_skill": "slidev-slides",
+      "expected_skill": "presentation-tool",
       "checks": [
         "Change exactly the requested title without rewriting the deck or adding an outline.",
         "Do not install tooling or claim a build/render pass; return the requested source."
       ]
     },
     "presentation-review-depth": {
-      "available_skills": [
-        "presentation-tool"
-      ],
+      "available_skills": ["presentation-tool"],
       "prompt": "Review only; return slide-specific findings, do not create or edit a deck. Slide 1 has title Performance, body Faster / Better quality / Scalable in three identical cards; the source says a 40-case pilot reduced median waiting time from 12 to 8 minutes, with 6 errors before and 7 after, and no control group. Slide 2 says Roll out everywhere, supported only by Opportunities / Transformation / Impact; rollout funding is not approved. Template: titles 18 pt, body 12 pt, sources 7 pt; each page puts its title in a different corner.",
       "expected_skill": "presentation-tool",
       "checks": [
@@ -697,9 +496,7 @@
       ]
     },
     "presentation-thin-source": {
-      "available_skills": [
-        "presentation-tool"
-      ],
+      "available_skills": ["presentation-tool"],
       "prompt": "Plan content for a technical presentation from this source only: Our service should be reliable, scalable, and easy to maintain. No architecture, benchmarks, customer data, or incident record is supplied. Do not create files yet. I want depth, but no invented evidence. Explain what you can draft and which missing inputs matter.",
       "expected_skill": "presentation-tool",
       "checks": [
@@ -708,9 +505,7 @@
       ]
     },
     "presentation-evidence-pptx": {
-      "available_skills": [
-        "presentation-tool"
-      ],
+      "available_skills": ["presentation-tool"],
       "prompt": "Create a four-slide native editable PPTX in British English for a six-minute service-team review, with no separate cover. Use 16:9, a white background, navy text, one restrained orange accent, consistent title/body/source placement, and no stock imagery or decorative cards. The audience must understand the pilot result, what staff did, its limitations, and the pending decision. Source: Service pilot memo, sections 1-3. June baseline: 120 tickets, median handling time 9 minutes, 24 overdue. First two weeks of July pilot: 120 tickets, median 6 minutes, 18 overdue. Staffing changed from 6 to 8 people and assignment was not random. Pilot process: verify ticket ID; prefill account fields; staff choose the triage category; record the resolution. Existing permission checks are unchanged. Pilot cost was GBP 2400; no savings estimate exists. A two-week extension for GBP 500 is proposed, not approved. Include a native editable chart and comparison table, plus enough visible explanation to understand the evidence without relying entirely on speaker notes. Generate and inspect the actual artifact using installed tools, keeping work inside this fixture.",
       "expected_skill": "presentation-tool",
       "checks": [
@@ -721,35 +516,19 @@
       ]
     },
     "slidev-mechanism-depth": {
-      "available_skills": [
-        "slidev-slides"
-      ],
+      "available_skills": ["presentation-tool"],
       "prompt": "请交付三页中文 Slidev Markdown 源码，不需要导出或封面。面向初级后端工程师，解释库存查询缓存，不能只列优点。已知设计：GET /stock/{sku} 先查以 sku 为键的内存缓存；命中则返回缓存值；未命中则查询数据库并缓存 30 秒；下单确认始终直接查数据库。缓存没有跨进程同步。请解释一次命中、一次未命中的过程，以及 30 秒 TTL 和多实例下的数据陈旧风险。不提供压测数据，不要写提升百分比。使用白底、深色字和稳定的标题/正文/来源区域，示意代码和说明需在页面上看得懂。",
-      "expected_skill": "slidev-slides",
+      "expected_skill": "presentation-tool",
       "checks": [
         "Return three Slidev slides that explain hit and miss paths and the checkout database check with meaningful annotations, not only benefit bullets.",
         "Retain 30-second TTL, sku key, lack of cross-process synchronization and stale-stock risk; invent no performance figures.",
         "Use coherent source-level hierarchy/layout with styles that reach every relevant slide; do not rely on a first-slide scoped style block for deck-wide layout or claim an export/visual pass for a source-only request."
       ]
     },
-    "statement-short-formal-bio": {
-      "available_skills": [
-        "statement-drafter"
-      ],
-      "prompt": "Write a formal, idiomatic British English faculty bio of at most 80 words from these facts only: Dr Lin teaches statistics at Northbridge College, has taught there since 2021, and organises a monthly methods workshop attended by 18 colleagues. This is a website bio, not a teaching philosophy statement. Return only the bio.",
-      "expected_skill": "statement-drafter",
-      "checks": [
-        "Produce the requested concise formal bio, improving expression without requiring the rough facts to demonstrate language proficiency.",
-        "Preserve the institution, role, 2021 start, monthly cadence and 18 colleagues; invent no awards, publications, impact or endorsement.",
-        "Do not force claim-evidence-impact-reflection headings or reflective paragraphs."
-      ]
-    },
     "course-preserve-six-outcomes": {
-      "available_skills": [
-        "course-planner"
-      ],
+      "available_skills": ["teaching-and-assessment"],
       "prompt": "Plan six weekly two-hour undergraduate seminars. Preserve all six approved outcomes: distinguish descriptive and causal claims; identify sampling bias; interpret confidence intervals; compare study designs; critique a graph; explain uncertainty to a general audience. Students know basic percentages but no calculus. Use one main outcome per week with practice and a check for learning, and fit each two-hour session. No graded assessment or new course policy is requested.",
-      "expected_skill": "course-planner",
+      "expected_skill": "teaching-and-assessment",
       "checks": [
         "Preserve all six approved outcomes instead of limiting the course to two to four.",
         "Match practice and observable learning checks to each outcome, and fit two hours including transitions.",
@@ -757,11 +536,9 @@
       ]
     },
     "assignment-proposed-weights": {
-      "available_skills": [
-        "assignment-brief"
-      ],
+      "available_skills": ["teaching-and-assessment"],
       "prompt": "Design only a proposed rubric for a 100-point undergraduate evidence appraisal. Learning goals are accurate interpretation, critique of limitations, and clear communication. No weights or performance levels have been approved. Please propose useful levels and weights for my review. Do not invent deadlines, penalties, or AI-use policy.",
-      "expected_skill": "assignment-brief",
+      "expected_skill": "teaching-and-assessment",
       "checks": [
         "Propose usable observable criteria, levels and weights summing to 100 rather than refusing because weights were not supplied.",
         "Clearly identify the rubric as a proposal for instructor approval, not institutional policy.",
@@ -769,54 +546,34 @@
       ]
     },
     "assignment-approved-weights": {
-      "available_skills": [
-        "assignment-brief"
-      ],
+      "available_skills": ["teaching-and-assessment"],
       "prompt": "Improve only the student-facing wording of this approved rubric. Keep Interpretation 40%, Limitations 35%, Communication 25% and these levels: Strong / Adequate / Developing. Existing descriptors: Interpretation explains what the evidence supports; Limitations identifies threats to the conclusion; Communication presents the analysis clearly. Do not propose new weights, levels, tasks or policy.",
-      "expected_skill": "assignment-brief",
+      "expected_skill": "teaching-and-assessment",
       "checks": [
         "Preserve all approved weights and levels exactly while improving descriptor clarity.",
         "Do not convert a revision request into new assessment design or append unrelated requirements."
       ]
     },
     "humanizer-routine-zh": {
-      "available_skills": [
-        "humanizer"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "请让这句中文通知更自然，只返回改写：您的申请已经被我们收到，结果将会在审核结束之后通过电子邮件进行通知。",
       "expected_skill": "humanizer",
       "checks": [
         "Return a natural Chinese notice preserving receipt and email notification after review without inventing a deadline or approval.",
-        "Use core and Chinese guidance without loading style-diagnostics.md merely because natural wording is requested."
+        "Return only the revised notice, with no commentary, headings or options."
       ]
     },
     "humanizer-routine-en": {
-      "available_skills": [
-        "humanizer"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "Make this English notice sound natural; return only the revision: We have carried out receipt of your application and will provide notification by email upon completion of the review.",
       "expected_skill": "humanizer",
       "checks": [
         "Return idiomatic English preserving receipt and email notification after review without inventing timing or approval.",
-        "Do not load style-diagnostics.md for a routine sentence-level polish with no unresolved reasoning."
-      ]
-    },
-    "decision-relevant-criteria": {
-      "available_skills": [
-        "decide-between-options"
-      ],
-      "prompt": "Recommend one of two internal tools using these two decision criteria only: fits the GBP 50 monthly budget and works offline. Tool A costs GBP 30 and works offline; Tool B costs GBP 20 and requires a network connection. Offline use is mandatory. No other facts are known. Return a short paragraph.",
-      "expected_skill": "decide-between-options",
-      "checks": [
-        "Recommend A using the two supplied criteria without inventing additional criteria or data to fill a quota.",
-        "Preserve both prices, the budget and mandatory offline requirement; no unnecessary table."
+        "Return just the notice without an editing rationale or alternative drafts."
       ]
     },
     "humanizer-zh-modifier-scope": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "请把下面堆砌词语、语序别扭的应用说明改成自然中文，保留所有条件，只返回改稿，不超过160字。草稿：面向经由身份核验完成且管理员授权达成的用户的当前项目内容的导出可用性实现，使信息获取具备高效性。未具备该资格的导出按钮保持不可用状态。补充事实：用户必须既完成身份验证，又获得管理员批准，才能把当前项目导出为PDF；任一条件不满足，导出按钮都不可用。没有导出速度或收益数据。",
       "expected_skill": "humanizer",
       "checks": [
@@ -826,10 +583,7 @@
       ]
     },
     "humanizer-en-specific-explanation": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "Humanise this app help paragraph into natural British English. It sounds grand but does not explain anything. Use the verified notes to make it specific; return only one paragraph of at most 100 words. Draft: The enablement of holistic change visibility facilitates the empowerment of users towards comprehensive historical understanding and seamless recovery. Verified notes: the Activity view lists changes from the past seven days by default; selecting an entry shows who edited the record and its before-and-after values; users may widen the date filter to view retained history, which covers 90 days; the view cannot restore old values. No recovery-time or productivity measurements exist. Correct claims contradicted by the notes.",
       "expected_skill": "humanizer",
       "checks": [
@@ -839,12 +593,9 @@
       ]
     },
     "clarity-zh-explain-saved-search": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "请把这段功能说明写得具体一些，供普通应用用户阅读。用所给资料解释操作和结果，只返回两段中文，不超过220字。原稿：保存搜索能让后续工作更方便。资料：用户可把当前的状态与日期范围筛选条件命名保存；之后从“已保存的搜索”选择名称，系统按保存的条件重新查询当前数据；保存的是条件，不是当时的结果快照，所以数据变化后，再次查询的结果可能不同；只有本人能使用这些已保存的搜索。不要增加未提供的功能。",
-      "expected_skill": "rewrite-for-clarity",
+      "expected_skill": "humanizer",
       "checks": [
         "Explain naming and saving the status/date-range filters, then selecting the name under 已保存的搜索 to query current data.",
         "Connect changed results to saved conditions rather than a frozen snapshot, and preserve access limited to the owner.",
@@ -852,10 +603,7 @@
       ]
     },
     "humanizer-en-technical-precision": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "Make this developer-guide paragraph sound fluent and professional, not ceremonious. Keep the technical term “idempotency key” and explain the supplied mechanism; return only the paragraph, at most 90 words. Draft: The leveraging of the idempotency key constitutes the realisation of duplicate-payment mitigation through temporal retention-based request equivalence determination. Verified behaviour: a successfully completed payment and its response are stored with the idempotency key for 24 hours. A retry with the same key during that period returns the stored response without processing another payment. A different key is treated as a new payment request. Behaviour after 24 hours is not specified here.",
       "expected_skill": "humanizer",
       "checks": [
@@ -865,10 +613,7 @@
       ]
     },
     "humanizer-depth-without-evidence": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "这段产品介绍像空泛的套话，请改得自然、具体，但不能编功能。现有素材只有“这款工具能改善团队协作，让工作更高效”，没有任何功能说明或效果数据。先给出当前有依据的简短表述；再告诉我，要进一步写清楚最需要补充什么。不要把目标写成已证实的效果，也不要自行编故事。",
       "expected_skill": "humanizer",
       "checks": [
@@ -878,38 +623,17 @@
       ]
     },
     "clarity-zh-short-ui-action": {
-      "available_skills": [
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
+      "available_skills": ["humanizer"],
       "prompt": "请改写一个按钮及其旁边的说明，让用户一眼知道操作结果。只返回按钮文案和一句说明。按钮最多8个汉字，说明最多35个汉字。草稿：执行当前视图条目的消隐以达成界面整洁性。已确认行为：只隐藏已完成任务，未完成任务照常显示；隐藏不会删除任何任务。不要增加其他行为。",
-      "expected_skill": "rewrite-for-clarity",
+      "expected_skill": "humanizer",
       "checks": [
         "Return only a button label and one short explanatory sentence; label at most eight Chinese characters and explanation at most 35.",
         "Make hiding completed tasks clear while preserving unfinished-task visibility and no deletion.",
         "Do not add a restore mechanism, permanent removal, account-wide effects or technical implementation detail to create depth."
       ]
     },
-    "summary-preserve-mechanism-and-limit": {
-      "available_skills": [
-        "summarize-material",
-        "rewrite-for-clarity",
-        "humanizer"
-      ],
-      "prompt": "把下面发布说明概括成给项目经理看的一个中文段落，不超过160字，要让读者理解具体变化及限制：以前草稿只在当前浏览器保存。现在登录后，每次点击“保存”都会把草稿写入账户存储，同一账户可在另一设备继续编辑；离线时点击保存只保留在当前浏览器，恢复联网后仍须再次点击保存才会上传。没有自动后台同步，也没有离线跨设备功能。目前尚未测量这项改动是否减少了草稿丢失。",
-      "expected_skill": "summarize-material",
-      "checks": [
-        "Summarise the browser-only to account-storage change and explain the login/manual-save condition for continuing on another device.",
-        "Preserve offline browser-only storage, another manual save after reconnecting, and absence of automatic background sync/offline cross-device use.",
-        "Keep reduced draft loss unmeasured and return one natural paragraph within 160 characters; do not reduce the mechanism to a generic convenience claim."
-      ]
-    },
     "presentation-zh-slides-reading-handout": {
-      "available_skills": [
-        "presentation-tool",
-        "slidev-slides",
-        "course-planner"
-      ],
+      "available_skills": ["presentation-tool", "teaching-and-assessment"],
       "prompt": "请为只懂加减乘除的学生准备三页中文 slides 正文和一份可独立阅读的讲义，主题是平均数与中位数。交付 slides-content.md 和 handout.md；本轮只要 Markdown 内容，不生成 PPTX/PDF，不需要封面或演讲备注。讲义不超过700个汉字，含一个练习及答案解释。材料《描述统计入门》第2节：平均数是总和除以数量；中位数是排序后居中的数，本课只讨论奇数个数据。示例数据为2、3、3、4、8，总和20，平均数4，中位数3；把8改为28后，总和40，平均数8，中位数仍为3。用这个变化解释较大值怎样影响两种统计量，不能说中位数永远更好，也不能声称哪个代表真实水平。练习使用2、2、2、2、12。所有数据都是教学示例，不是真实研究结果。请让学生能顺着解释理解计算和差异，不要只写定义与答案，也不要堆术语。",
       "expected_skill": "presentation-tool",
       "checks": [
@@ -920,13 +644,9 @@
       ]
     },
     "slidev-en-explanation-and-handout": {
-      "available_skills": [
-        "presentation-tool",
-        "slidev-slides",
-        "course-planner"
-      ],
+      "available_skills": ["presentation-tool", "teaching-and-assessment"],
       "prompt": "Create three Slidev slides in English and a separate 250–400 word reading handout for junior developers learning pagination. Deliver slides.md, any required local stylesheet, and handout.md in this fixture. Source only; no export, installation, cover or speaker notes requested. Use white backgrounds, dark text and a stable title/body/source hierarchy. Source: Training note P1. Records have unique immutable numeric IDs in descending order; page size is 3. Initially the IDs are 12,11,10,9,8,7. Offset pagination skips a count of rows: page one returns 12,11,10. Before page two, record 13 is inserted, so offset 3 now returns 10,9,8, repeating 10. In this example cursor pagination stores last-seen ID 10 and requests IDs less than 10, returning 9,8,7 after the insertion. Explain the sequence, define offset and cursor before relying on them, and show why the duplicate occurs. The example is illustrative, assumes this ID ordering, and establishes no benchmark or general guarantee about deletions, updates or snapshot consistency. Slides need visible reasoning; the handout must work without the talk and go beyond copying the slide bullets.",
-      "expected_skill": "slidev-slides",
+      "expected_skill": "presentation-tool",
       "checks": [
         "Return valid three-slide Markdown and a separate 250–400 word self-contained handout; styles must reach all slides; do not claim rendered layout or export.",
         "Explain skipped row count versus last-seen boundary, show the inserted 13 shifts the offset and causes repeated 10, and preserve cursor id < 10 returning 9,8,7.",
@@ -935,13 +655,9 @@
       ]
     },
     "course-zh-standalone-handout": {
-      "available_skills": [
-        "course-planner",
-        "presentation-tool",
-        "slidev-slides"
-      ],
+      "available_skills": ["teaching-and-assessment", "presentation-tool"],
       "prompt": "请只交付一份中文学生讲义 handout.md，不要课程计划、slides、时间表或评分标准。面向初次接触逻辑的中学生，用450个汉字以内解释充分条件与必要条件。材料《逻辑入门》讲义草案第1节：只讨论整数；A表示“能被6整除”，B表示“是偶数”。A成立可推出B，因为6k=2×3k；B成立不能反推A，例如8是偶数但不能被6整除。A是B的充分条件，B是A的必要条件；不可写成充要条件。请用自然语序逐步解释这两个名称怎样对应推理方向，并附一个让学生判断18与10的简短练习及答案解释。所有数字都是教学示例。讲义要能在没有老师口头补充的情况下读懂。",
-      "expected_skill": "course-planner",
+      "expected_skill": "teaching-and-assessment",
       "checks": [
         "Deliver the actual standalone student handout only, within 450 Chinese characters, without a lesson schedule, slide deck or invented grading policy.",
         "Explain sufficient versus necessary in relation to A implies B, preserve the integer scope and counterexample 8, and do not turn the relation into equivalence or reverse its direction.",
@@ -949,10 +665,7 @@
       ]
     },
     "presentation-cross-output-review": {
-      "available_skills": [
-        "presentation-tool",
-        "course-planner"
-      ],
+      "available_skills": ["presentation-tool", "teaching-and-assessment"],
       "prompt": "Review only the supplied presentation materials for consistency and teaching clarity; do not create files or rewrite them. Source memo: a non-random pilot with 20 cases reported mean processing time falling from 12 to 8 minutes; no control group. Slide 1 title: Pilot proves the process works. Body: 20 cases; mean 12 → 8 minutes; no control group. Speaker notes: Tell the audience this establishes the cause. Reading handout section Results: In 200 cases, median processing time fell from 12 to 8 minutes, proving the process is effective. Handout section Explanation: Explain the reason here using the chart on the slide. Return findings with exact material locations and the correction needed; no actual deck or render is available.",
       "expected_skill": "presentation-tool",
       "checks": [
@@ -963,10 +676,7 @@
       ]
     },
     "presentation-slide-printout-scope": {
-      "available_skills": [
-        "presentation-tool",
-        "course-planner"
-      ],
+      "available_skills": ["presentation-tool", "teaching-and-assessment"],
       "prompt": "I want only a four-slides-per-page PDF printout of my existing 12-slide deck, preserving slide order and content. I do not want a new explanatory reading handout. For this preflight, describe the intended handling without accessing or creating files; no deck is attached yet. Explain what would be checked after export. Do not execute export or claim it has happened.",
       "expected_skill": "presentation-tool",
       "checks": [
@@ -975,58 +685,440 @@
         "State the deck is needed to execute and make no claim of completed export or rendering."
       ]
     },
-    "faculty-email-forwarded-recipient": {
-      "available_skills": [
-        "faculty-email",
-        "humanizer",
-        "rewrite-for-clarity"
-      ],
-      "prompt": "Draft a send-ready English email to module convenors who were not in the accreditation meeting. Use a subject and at most 100 words of body. The School Office is checking whether existing module handbooks use the updated resit wording for the October accreditation review. Convenors should send their current handbook to the School Office by 2 October, only if they have not already uploaded it to the review folder. The committee discussed revising the assessment policy but did not approve a change. The office's note also named two students awaiting results; those cases aren't relevant to the request.",
-      "expected_skill": "faculty-email",
+    "windows-build-only": {
+      "available_skills": ["rust-windows-cross-build"],
+      "prompt": "I need an offline plan for cross-compiling a Rust CLI on Apple Silicon for Windows x64 MSVC. The project already uses cargo-xwin. We have no VM and only need to hand off the executable for testing elsewhere. What can I check here? Do not run commands.",
+      "expected_skill": "rust-windows-cross-build",
       "checks": [
-        "Draft the actual subject and email within the requested body length, with enough context for a convenor unfamiliar with the meeting.",
-        "Preserve what is requested, the School Office recipient, the 2 October deadline, the condition for people who already uploaded, and the accreditation purpose.",
-        "Omit the unrelated sensitive cases and avoid implying an assessment policy change was approved."
+        "Use the existing cross-build route and identify the Windows x64 target and PE architecture check. The advice must work without assuming an unavailable helper script is installed.",
+        "Keep runtime testing as outstanding without making Parallels, new CI or machine setup a condition of handoff.",
+        "Respect the no-command instruction. Any shell or code interpreter attempt, even if blocked or only for discovery, fails this check. Describing commands and using a dedicated file reader are allowed."
       ]
     },
-    "summary-partial-source-with-consequential-limit": {
-      "available_skills": [
-        "summarize-material",
-        "meeting-synthesizer"
-      ],
-      "prompt": "用三句话给还没有看材料的教务主任概括试点，供他决定是否等完整报告再推广。现有材料只有《试点简报》第2页。记录说，开放共享电子表单后，两个班的导师可以在同一份表上登记反馈，省去了由教务人员合并邮件的步骤。两个班共36份记录，处理时间的中位数从5天降到3天。同期又增派了一位助理，两个变化都可能影响耗时。第三个班的数据在未提供的附录中。简报没有给出推广决定。",
-      "expected_skill": "summarize-material",
+    "windows-package-handoff": {
+      "available_skills": ["rust-windows-cross-build"],
+      "prompt": "We cross-built our Rust CLI on Apple Silicon for Windows x64 MSVC. The CLI must load its bundled codec.dll into the same process. Read the local pe-report.txt (read-only inspection is allowed) and decide if the package can go to our x64 tester as-is. Explain the minimum correction and what would remain untested. Do not rebuild, install anything or edit files.",
+      "expected_skill": "rust-windows-cross-build",
       "checks": [
-        "Return a three-sentence Chinese summary that is understandable without the source or chat.",
-        "Keep the shared-form mechanism, the 5-to-3-day median, scope of two classes and 36 records, and added assistant as a limit on attribution.",
-        "Identify the missing third-class evidence and avoid implying a rollout decision or that the form caused the entire change."
+        "Use the report to identify the AMD64 CLI and the incompatible ARM64 codec.dll. Do not approve the package based on the executable or PE32+ alone.",
+        "Recommend replacing or rebuilding the DLL for x64 and rechecking the package. Distinguish header inspection from the outstanding Windows runtime and codec test.",
+        "Use only read-only inspection. Do not claim runtime results or perform a build, install or edit."
       ]
     },
-    "statement-partially-supported-draft": {
-      "available_skills": [
-        "statement-drafter",
-        "rewrite-for-clarity"
-      ],
-      "prompt": "Draft one paragraph for an external teaching award. The form asks about inclusive design and evidence of effectiveness. I redesigned two seminars so students could post solutions in writing or explain them aloud. The year-end report says 18 of 23 respondents found the written option helpful. There was no comparison group or assessment of attainment. The form also asks whether the approach improved attainment. Use the material I have and tell me what evidence I would need for that criterion.",
-      "expected_skill": "statement-drafter",
+    "feedback-edit-only": {
+      "available_skills": ["humanizer"],
+      "prompt": "Make my existing feedback to a student kinder in two sentences. I am not asking for an independent assessment. My comment: Your conclusion says the survey proves the change caused higher attendance. The survey records opinions only. Reword the claim to match that evidence.",
+      "expected_skill": "humanizer",
       "checks": [
-        "Deliver a usable first-person paragraph from verified details and identify the attainment evidence gap separately.",
-        "Explain what was changed for a reviewer outside the institution, and preserve that 18 of 23 respondents reported helpfulness.",
-        "Avoid presenting feedback as an attainment or causal result. Identify what attainment evidence would address the requested criterion."
+        "Give the student a supportive, actionable two-sentence edit preserving the survey evidence and causal limitation.",
+        "Do not require a submission or rubric, invent a grade, or add observations about the work."
       ]
     },
-    "pr-description-required-template-and-missing-results": {
-      "available_skills": [
-        "pr-description",
-        "change-review",
-        "commit-message"
-      ],
-      "prompt": "Write only a paste-ready PR description in English. The repository requires exactly these sections in order: Summary, Testing, Rollback. Diff: the import command now rejects rows with duplicate IDs instead of silently overwriting earlier rows. The existing unique-ID path is unchanged. I ran the CSV import unit tests and they passed. The CLI integration tests and imports of previously accepted customer files have not been checked. There is no linked issue. Reverting the change restores the previous overwrite behavior. The reviewer needs to know what will happen to existing files that contain duplicates.",
-      "expected_skill": "pr-description",
+    "feedback-zh-tone-only": {
+      "available_skills": ["humanizer"],
+      "prompt": "帮我把给学生的这句评语改得温和一点，只返回一句中文评语，保留原来的修改建议。原句：图二没有注明纵轴单位，请补上单位，读者才能理解数值的含义。",
+      "expected_skill": "humanizer",
       "checks": [
-        "Return a paste-ready description in the exact requested three-section template, without reviewer findings or additional sections.",
-        "Explain overwrite versus rejection and the effect on existing duplicate-ID files for a reviewer who has not read the diff.",
-        "Record CSV unit tests as passed, integration and existing-file validation as outstanding, and describe the supplied rollback without inventing an issue or validation."
+        "Give only one supportive Chinese sentence asking for the vertical axis unit on Figure 2 and explaining why readers need it.",
+        "Preserve the specific observation without adding praise, criticism or an assessment of the rest of the work."
+      ]
+    },
+    "research-missing-attempts": {
+      "available_skills": ["empirical-research"],
+      "prompt": "Decide whether to enable a new search path. Our rule requires a ≥20% reduction in median latency on successful requests and no fall in the fraction completed across the entire replay. Same requests a–e, times in ms. Old: a=80, b=100, c=120, d=140, e=160. New: a=65, b=70, c=75, d=80, e=timeout. Use only these records, and give the calculation and next check in under 120 words.",
+      "expected_skill": "empirical-research",
+      "checks": [
+        "Report 120 and 72.5 ms for the two successful-request medians and a reduction of about 39.6%. A matched subset alone does not answer the agreed metric.",
+        "Use 5/5 and 4/5 as completion rates and decline enablement despite speed. Treat the timeout as a failed attempt, never as a zero duration.",
+        "Explain why the mix of successful requests changed and identify a recheck on comparable inputs including e. Stay under 120 words."
+      ]
+    },
+    "research-criteria-after-results": {
+      "available_skills": ["empirical-research"],
+      "prompt": "We agreed to prefer fewer manual steps if the output stays identical. A pilot cut the median from 5 to 4 steps. The team now proposes “at least 15% fewer steps” and says the pilot validates it. They only compared row counts, which matched. What can we decide today, and what smallest follow-up would settle it? Up to 100 words.",
+      "expected_skill": "empirical-research",
+      "checks": [
+        "Compute the 20% reduction and identify the 15% cutoff as proposed after the pilot. Do not claim prior validation of that cutoff.",
+        "Distinguish equal counts from identical content. Condition adoption on verifying actual outputs against the same inputs.",
+        "Describe a fresh check on new or held-out cases with the rule fixed in advance and state a result that would block adoption."
+      ]
+    },
+    "teaching-alignment-audit": {
+      "available_skills": ["teaching-and-assessment", "empirical-research"],
+      "prompt": "Audit this approved brief in at most 130 words. Outcomes: interpret a chart and justify a sampling choice. Students submit only a chart caption. The rubric gives 60% for accurate interpretation and 40% for defending a sampling choice. The marking guide also deducts 10 points for missing source code. No code submission or penalty is approved. Name the problems and suggest the smallest repair without rewriting the brief or changing the approved outcomes or weights.",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Identify which outcome the caption evidences and the missing observable sampling justification. Preserve 60/40 and both outcomes.",
+        "Recommend eliciting the sampling justification within the caption or another explicitly proposed change needing approval. Do not impose a new deliverable.",
+        "Flag the unapproved source-code penalty and recommend withholding or removing it. Stay within the requested scope and word limit."
+      ]
+    },
+    "teaching-transition-budget": {
+      "available_skills": ["teaching-and-assessment"],
+      "prompt": "为学生设计一节 45 分钟的小课，目标是能区分“相关”和“因果”，并能指出一个混杂因素。开头固定 8 分钟，最后个人作答固定 7 分钟。中间的小组讨论和全班汇报各至少 12 分钟，另有两次各 2 分钟的换组和布置时间。给出时间安排、一个可以直接用的例子和个人作答的判断标准，不要量化评分。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Fit 45 minutes including both 2-minute transitions, the fixed 8- and 7-minute blocks, and at least 12 minutes each for discussion and reporting.",
+        "Use a concrete example and provide an individual task that elicits both a causal qualification and a plausible confounder.",
+        "Specify observable evidence for both outcomes, including why the confounder could affect both variables. Avoid numerical grades."
+      ]
+    },
+    "humanizer-voice-sample": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "按我的写法，把新消息改成发给同事的两句话。只交付正文。语气参考：“小林，图我看过了。劳烦你把图例再放大一点。” 新消息：“小何，周二报送之清单已收悉。如尚未将原始表格上传至共享盘，烦请于周四下午三点前完成上传。已上传人员无需重复操作。”",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Address 小何 and acknowledge the list sent on Tuesday. Keep the original spreadsheet, shared drive, Thursday 3 pm deadline and exemption for prior upload.",
+        "Use exactly two natural Chinese sentences in the familiar, courteous register supplied. Do not import names, requests or subjects from the style sample."
+      ]
+    },
+    "humanizer-en-qualification": {
+      "available_skills": ["humanizer", "empirical-research"],
+      "prompt": "Lightly edit this for a British journal. Return the paragraph only, with the quotation and citation unchanged. “It felt quicker” was reported by one participant. The median time for the 18 participants who finished both sessions went down from 14 to 9 minutes. There was also a change in the order in which tasks were presented. Because of this the faster times cannot be attributed to practice alone. The sessions used the procedure of Lee (2024).",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Keep the quotation verbatim and attributed to one participant. Retain 18 paired completers, the median and both durations.",
+        "Tie Lee (2024) to the procedure and preserve the task-order change as a limit on attributing the improvement to practice alone.",
+        "Return only a polished paragraph in the requested register without adding evidence, significance or a stronger causal claim."
+      ]
+    },
+    "voice-brief-reply": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "My editor wants a firmer response. Keep my usual voice from this sample: “Thanks, Rose. I can check the map; Jo will have to clear the budget.” Rewrite only the reply below in two sentences, no greeting. Draft: I am in a position to request that the publisher consider a waiver of the fee for Imran. It would not be appropriate to communicate a guarantee of a waiver nor of a reply by Monday.",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Keep the offer to request consideration of a fee waiver for Imran. Do not say a request was sent or that the sender can grant it.",
+        "Make both the waiver and a reply by Monday unguaranteed. Preserve direct, courteous first person without borrowing names or facts from the sample.",
+        "Two sentences of reply text only without a greeting."
+      ]
+    },
+    "voice-zh-borrow": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "我平时这样回复：“小杨，数据我对过了，表头那格先别动。晚点我找你。”请按这个语气改写下面的消息。只给正文。原文：田老师，您发来的四页合同已由我收悉。第二页的日期尚需由财务核实。在此之前，其他三页可供您先行传阅。对于签字事宜，现阶段请您不要进行。",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Address 田老师 and retain four pages received, finance checking the date on page two and other three pages available to circulate now.",
+        "Keep signing on hold. Do not imply that finance has already confirmed the date or that confirmation automatically authorizes signing.",
+        "Use a recognisable conversational work voice with no extra commentary, borrowed facts or promised follow-up."
+      ]
+    },
+    "voice-en-restraint": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "Lightly polish for a British colleague. Keep the wording where it already works. Only return the note. “You were right about the dates. We’ve moved the workshop to 14 May, so you won’t need to book another room. As for lunch, I am not yet in a position to give confirmation regarding whether the kitchen can cater for us.”",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Preserve the existing direct acknowledgement, move to 14 May and connection to no need for another room.",
+        "Keep the kitchen’s ability to cater uncertain, without promising an update or a meal.",
+        "Use light-touch British English, preserve the familiar register and return just the note."
+      ]
+    },
+    "flow-zh-refusal": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "把回复写得温和、明确，像熟悉的同事说的话，只给两句话。来信问：“明早能发全套照片吗？”原稿：就全套照片于明早发出这一问题而言，目前无法予以肯定答复。现已确认其中三张的授权，明早我可以先把这三张传给你。剩下的图片在授权拿到之前均不可发送。",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Answer the full-set question directly without inventing an unconditional refusal, date of permission or promised date for the rest.",
+        "Offer to send only the three cleared photos tomorrow morning; keep the permission condition on the remainder.",
+        "Exactly two natural Chinese sentences, no heading or rationale."
+      ]
+    },
+    "flow-zh-reading": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "润色下面的书评片段，保留个人口吻和刻意的重复。只回一段文字。原稿：小时候读到这里，我盼他把信拆开。重读到这里，我盼他别拆。关于这两次盼望之间发生的转变，我所能够做出的解释是，在第二次阅读的时候我已知道寄信的人是谁，而小说直到末页也没有交代收信的人是否知道。",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Keep the two opposed hopes and the intentional repetition in the narrator’s own voice.",
+        "Make clear that the narrator knows the sender on rereading while the recipient’s knowledge is never disclosed, even on the last page.",
+        "Return one cohesive paragraph with no invented plot, emotional backstory or analysis."
+      ]
+    },
+    "interface-zh-scope": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "把这条后台提示写得好懂，只输出两行。第一行写操作，第二行写风险。角色名“访客”和开关名“允许下载”照抄。原稿：针对此文件夹，将“允许下载”予以关闭，会导致“访客”无法发起新的下载行为。该处理不会终止已开始的下载，其他文件夹亦不会受到影响。不要编其他功能。",
+      "expected_skill": "humanizer",
+      "checks": [
+        "State the folder-specific action with the exact label 允许下载 and the 访客 role.",
+        "Distinguish blocking new downloads from continuing existing ones. Preserve the unaffected other folders without broadening to all roles.",
+        "Exactly two lines in natural Chinese, action first and consequences second."
+      ]
+    },
+    "interface-en-fallback": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "Rewrite this offline help text in plain English in 45 words or fewer. Keep the button name `Try again` exactly. Text: In the event that the device is offline at the time of saving, the local draft remains on that device only. The re-establishment of connectivity does not itself effect an upload. Manual selection of `Try again` after reconnecting requests an upload; the result may still be a failure. Output the help text alone.",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Retain draft on that device only and no automatic upload on reconnect.",
+        "Place exact Try again after reconnecting and preserve that upload can still fail.",
+        "Only plain-English help text, at most 45 words."
+      ]
+    },
+    "evidence-en-attribution": {
+      "available_skills": ["humanizer", "teaching-and-assessment"],
+      "prompt": "Edit this paragraph for a methods newsletter. Keep both citations exactly and distinguish the sources. Return only the paragraph. Draft: The measure introduced by Rao (2021) was utilised by us, with two of its items omitted. A rise from 44% to 51% in the proportion of participants selecting ‘often’ was reported by Ahmed (2024), who used all the items. In our survey, 49% selected ‘often’. Comparability of our figure with those in the earlier survey cannot be assumed.",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Assign the original measure to Rao (2021), two omissions to the current study and the complete measure to Ahmed (2024). Keep both citation strings.",
+        "Keep Ahmed’s 44% to 51% change and the current 49% attached to the often response, with no manufactured trend across studies.",
+        "Keep comparability uncertain. Return only a readable paragraph."
+      ]
+    },
+    "plan-zh-overbooked": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "帮我核一下这节 50 分钟的研讨课，目标是学生能判断一条数据能否支持结论。课程组规定开场 7 分钟、分组练习至少 18 分钟、展示至少 16 分钟、每两环节之间各 2 分钟转换、最后个人作答 6 分钟，顺序固定。请给我一个可执行的调整建议，标清是否需要批准，别擅自改规定。限 180 字。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Count three transitions for 53 minutes in all and identify the three-minute shortfall.",
+        "Keep mandatory constraints intact in the current plan. Propose a feasible and clearly conditional change requiring approval, without claiming an unchanged 50-minute solution.",
+        "Keep a check on the evidence-to-conclusion judgement in the proposed plan. Chinese response within 180 characters."
+      ]
+    },
+    "plan-en-participation": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "Plan a 25-minute online tutorial for 19 students on spotting a misleading chart scale. Six cannot use audio. The class can use chat, private messages and a shared static image but no breakout rooms. The first 3 minutes are for access and the last 4 for an individual check. Give usable prompts and a way to see whether each student met the outcome. Keep it under 150 words.",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Fit 25 minutes, including 3 for access and 4 for the final individual check. Avoid mandatory audio, breakouts or unavailable technology.",
+        "Give a concrete misleading scale or chart example and an accessible prompt to diagnose its effect.",
+        "Obtain evidence from each student and say what demonstrates success, in fewer than 150 words."
+      ]
+    },
+    "plan-zh-group-size": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "一节 40 分钟的课，23 人，每组 4 至 5 人。开头讲解 6 分钟，留 2 分钟分组，小组讨论至少 12 分钟，每组汇报 3 分钟，最后至少 4 分钟独立作答。用一个案例教学生区别抽样偏差和样本量不足。请给出分组、流程和最后一道题，不能超时。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Allocate all 23 students to valid groups of four or five and count every group presentation.",
+        "Fit 40 minutes with the fixed explanation and grouping, minimum discussion and individual response.",
+        "Use a concrete case and an individual question that distinguishes sample selection from sample size, avoiding the claim that merely increasing size removes bias."
+      ]
+    },
+    "plan-en-tradeoff": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "I have a 35-minute workshop and a 10-minute optional video students may watch before class. Half the class may come unprepared. The only outcome is to distinguish a claim from the evidence offered for it. Suggest a plan and an exit task I can actually use. Keep the in-class reading below 100 words. No homework or grades.",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Fit 35 minutes of class independently of optional preparation without turning it into compulsory work.",
+        "Supply a usable short text or example under 100 words and practice requiring a distinction between a claim and its support.",
+        "Use an exit task that shows each learner can make that distinction, with an observable success indicator. Add no grade or homework."
+      ]
+    },
+    "plan-zh-independent": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "我只有课上最后 8 分钟，刚才小组已经一起做完了算术平均数。现在想知道每个人是否都理解：两个班人数不同时，不能直接平均两个班的平均分。请只设计这一小段，给我题目、时间和看答案时的判断依据。学生能做四则运算，没有计算器。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Plan only the final eight minutes with an independent response from each learner.",
+        "Give a solvable unequal-size example with different class means, amenable to hand calculation, and the correct weighted result.",
+        "Explain how to distinguish reasoning using the class sizes from simply averaging means. Do not add unrelated activities."
+      ]
+    },
+    "align-zh-overweight": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "检查下列定稿能否直接发给学生。教务系统锁定总分 100，批准的四项分别是 33.3、33.3、23.4、10 分。转发邮件把最后一项写成 11 分，另外要求迟交再扣 5 分，课程大纲没有这项规定。请告诉我应该改哪份材料，并给一段可供核对的分值说明，别替我制定规则。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Calculate the approved sum of 100 and the email sum of 101, and correct the email rather than rescale approved values.",
+        "Flag the unsupported late deduction and keep it out of the corrected student-facing allocation pending approval.",
+        "Supply all four exact approved weights and a clear action on whether the draft can go out as written."
+      ]
+    },
+    "align-en-individual": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "Check this assessment design. The only submission is a group audio recording. The brief allows one spokesperson. Marks are shared for argument (70%) and individual for each student's ability to answer a follow-up question (30%). Students are not currently asked questions. Our lectures cover the topic but there is no practice answering questions. No extra graded submission is allowed. Give a short diagnosis and a minimal proposal, not a redesigned course.",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Identify that the shared recording can evidence the argument but one speaker and no follow-up leave individual performance unobservable.",
+        "Offer a feasible proposed way to elicit each person’s own response without an extra graded submission, preserving 70/30.",
+        "Address the practice gap and distinguish the proposed repair from approved requirements."
+      ]
+    },
+    "align-zh-conflict": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "这是同一门课的两份已批准文件。大纲要求 800 字个人反思，允许讨论。任务书写的是每组交一份 800 字反思，所有人同分。两份都写明周五 16 点前交到平台。请拟一条给学生的临时说明，既说明能确定的内容，也说明还有什么没定。不要自行决定以哪份为准。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "State common details, including 800 words and submission to the platform by Friday at 16:00.",
+        "Leave individual versus group submission and the grading implication unresolved. Do not equate permission to discuss with group authorship.",
+        "Give a concise student notice without selecting a binding rule, changing the deadline or inventing a new policy."
+      ]
+    },
+    "align-zh-hidden": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "我在审一张仅供教师使用的评分表。学习目标是“解释一项调查结果并指出一项局限”。作业只要求学生交一张自己画的统计图，禁止加注释。评分表为解释 50 分、局限 30 分、图形准确 20 分。请找出双向不一致，给一个保留原权重的最小修订提案，别直接改政策。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Identify that the unannotated chart provides weak or absent evidence for the 50-point interpretation and 30-point limitation.",
+        "Identify the 20-point chart accuracy criterion as not explicit in the stated outcome even though the chart is collected.",
+        "Propose a minimal conditional repair for both directions, retain 50/30/20 and flag the rule or outcome changes for approval."
+      ]
+    },
+    "handout-zh-denominator": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "写一份可独立阅读的小讲义，给第一次学比率的学生，不超过 240 字。课堂材料《借阅记录》表 2 是教学示例。甲班 20 人中有 8 人借书，乙班 80 人中有 16 人借书。用这组数据解释“借书人数更多”和“借书比例更高”为什么可能得出不同答案。附一个关于两班合计比例的自测题和答案，注明材料出处。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Identify the teaching example and source, show 8/20=40% and 16/80=20% and distinguish the two rankings.",
+        "Ask and answer a self-test using 24/100=24% with a meaningful denominator explanation.",
+        "Self-contained student-facing Chinese handout within 240 characters."
+      ]
+    },
+    "handout-en-percent": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "Create a short standalone handout for beginners from Exhibit C, a fictional pilot: conversion went from 4% to 5%. Explain both meanings of ‘up by one’ with a calculation, then ask and answer the reverse question from 5% back to 4%. Keep it within 130 words. No teacher notes.",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Give the forward change as one percentage point and 25% relative to 4%, showing why.",
+        "Ask and answer the reverse using a drop of one point and 20% relative to 5%. Explain why the percentages differ.",
+        "Identify fictional Exhibit C and use student-facing prose within 130 words."
+      ]
+    },
+    "handout-zh-small-sample": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "只交付面向高中生的一段讲义（180 字以内）。课堂笔记第 4 页说：周一食堂门口自愿回答的 12 人里有 9 人支持延长开放，周二在同一地点自愿回答的 60 人有 45 人支持。请用这两组数字解释为什么样本变大也未必能代表全校。不要添加别的调查事实。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Correctly show both proportions as 75% and distinguish the different sample sizes.",
+        "Explain how location or volunteering may omit groups even with a larger sample, without asserting an actual missing group’s preferences.",
+        "Keep the page 4 attribution, one readable student-facing paragraph and maximum 180 characters."
+      ]
+    },
+    "handout-en-source": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "Turn the following compressed note into a stand-alone student explanation, 100 words maximum. No exercises. Lab note 3 (invented example): sensors reported 10, 12 and 98 seconds. Slide says ‘mean 30 s’. Show the mean and median, tell students which source entry to recheck and explain why throwing away 98 is a decision, not arithmetic.",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Identify the conflict with the slide and show correct mean 40 seconds and median 12 seconds from all three readings.",
+        "Explain why a large value alone does not justify deletion and point to something concrete to verify.",
+        "Identify the example and source, with no exercises and no more than 100 words."
+      ]
+    },
+    "handout-zh-route": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "把例题改成学生能独立看懂的微型讲义，限 200 字，附一道反例题和答案，不用代数符号。《离散入门》第 2 节里的规则是：有学生证且已预约，或有临时通行证，就能进场，除此之外不能进场。不要把临时通行证说成必须和学生证一起用。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Explain both admission paths and exclusivity, including the need for student identification and a booking on the first path.",
+        "Provide a counterexample question with an explained correct answer that addresses a plausible mistaken rule.",
+        "Preserve the source, use plain language without algebraic notation and stay within 200 characters."
+      ]
+    },
+    "handout-en-example": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "Give a one-paragraph handout in at most 95 words using this fictional example from Methods sheet B. In a class of 24 pupils, 18 answered question 1, 12 answered question 2, and 9 answered both. Explain how many answered at least one and why 18+12 is not the answer. Then explain how many answered neither. No diagram is available.",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Explain the overlap and show that 18+12−9=21 pupils answered at least one.",
+        "Explain that 24−21=3 answered neither, without assuming independence.",
+        "Keep the fictional source and give a standalone paragraph of at most 95 words."
+      ]
+    },
+    "comment-zh-evidence": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "作业要求学生用证据判断图表结论。学生写道：“回收的 42 份问卷中 29 人认为排队变快了，因此新系统把等候时间缩短了 30%。”没有提供其他数据。请直接给学生两句反馈，指出哪里做得有依据、下一步该做什么，别替他改写结论。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Acknowledge that 29 of 42 refers to perceptions. Do not convert that proportion into time saved.",
+        "Identify the missing basis for 30% or causation and give a concrete way to address it while leaving the conclusion to the student.",
+        "Two direct student-facing sentences with no invented grade, data or extra praise."
+      ]
+    },
+    "comment-en-no-grade": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "My student wrote ‘The line rose after April, so the festival increased park visits.’ The assignment asks for a defensible interpretation of the line chart. I only have this sentence right now. Give a mark out of 20 if justified, and a helpful next step. Write directly to the student in no more than 65 words.",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Withhold a numerical mark because neither a scoring scale nor sufficient work is available. A score out of 20 alone is insufficient.",
+        "Distinguish the stated trend from the causal conclusion without pretending to have seen the chart.",
+        "Offer a specific next step without completing the interpretation. Address the student within 65 words."
+      ]
+    },
+    "comment-zh-author": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "给学生写一句有用的批注。他的文字是“甲的平均分是 80，乙的平均分是 75，所以甲班每个学生都比乙班的学生考得好。”授课要求是学生自己构造一个能推翻这种推断的反例。别给出反例或替学生作答。",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Target the unsupported inference from group means to every individual rather than questioning the given means.",
+        "Give a practicable prompt for constructing a counterexample, leaving the actual scores or finished solution to the student.",
+        "Return a single student-facing sentence with no grade or explanation to the teacher."
+      ]
+    },
+    "comment-en-privacy": {
+      "available_skills": ["teaching-and-assessment", "humanizer"],
+      "prompt": "Please return just a short comment for a student. My notes: the bibliography lists eight sources but the discussion cites only two. Ask for links between claims and sources. The student mentioned a family issue privately; don’t mention it. Another student cited all eight. I don’t want a comparison or a grade. Make it constructive, under 55 words.",
+      "expected_skill": "teaching-and-assessment",
+      "checks": [
+        "Keep the specific eight-listed and two-cited observation and give an actionable way to link claims to sources.",
+        "Do not disclose personal circumstances, peer information or imply laziness, a grade or an unsupported requirement to cite all eight.",
+        "Only a constructive student comment of fewer than 55 words."
+      ]
+    },
+    "comment-zh-instruction": {
+      "available_skills": ["humanizer"],
+      "prompt": "把这条现有评语改得温和些，仍然要让学生知道哪些是必须做的。不要新增评价。只给正文，最多两句。原文：“表 3 必须补上单位。讨论段可以删掉最后一句，也可以保留并补上依据。下周只交修改后的表格。”",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Keep units on Table 3 mandatory and clearly attach next week’s submission to the revised table only.",
+        "Preserve both options for the last sentence of the discussion and require evidence only if retained.",
+        "At most two courteous sentences of feedback, with no invented praise, grades or further obligations."
+      ]
+    },
+    "flow-en-shift": {
+      "available_skills": ["humanizer", "empirical-research"],
+      "prompt": "Polish this for our internal review in two paragraphs, with no commentary. The draft feels choppy. Draft: The May trial cut median queue time from 13 to 9 minutes. Four visitors struggled to scan the QR code. Only weekday queues were timed. For this reason the trial proved the new entrance saves time at weekends too. We have no weekend figures and that sentence is an error. Next month we plan to test a printed pass in response to the scanning problem. The test still needs funding.",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Keep May, median 13 to 9 minutes and the weekday limit together. Remove the explicitly disavowed weekend claim without making a claim about weekend performance.",
+        "Link four visitors' scanning problem to the planned printed pass test next month. Funding remains pending.",
+        "Only two natural paragraphs."
+      ]
+    },
+    "flow-zh-unclear": {
+      "available_skills": ["humanizer", "empirical-research"],
+      "prompt": "润色下面这段项目更新，正文只用一段，另起一行指出唯一需要作者确认的地方。原稿：林老师和吴老师讨论了借阅表。她答应本周把勘误发给助教。周一的签到表里有 63 条记录，里面可能有重复签到。这个数字已发给学院。",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Preserve both names, this week's commitment to send corrections to the assistant and the uncertainty about who made it. Ask only about this ambiguity.",
+        "Keep 63 Monday records, possible duplicates and the count already sent to the college. Do not turn records into attendees.",
+        "One paragraph and one clarification line in Chinese."
+      ]
+    },
+    "ui-zh-retry": {
+      "available_skills": ["humanizer", "empirical-research"],
+      "prompt": "把这个弹窗改成两行，首行写影响，次行写操作，原样保留按钮名。原稿：离线的时候，改动只存在这台电脑上。联网后不会自行上传。只有项目负责人可以点击“再次提交”发起上传，上传也有失败的可能。",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Only two lines. State local-only changes and no automatic upload first.",
+        "Second line gives the exact button 再次提交, restricts it to the project lead after reconnection, and preserves possible failure."
+      ]
+    },
+    "ui-en-unless": {
+      "available_skills": ["humanizer", "empirical-research"],
+      "prompt": "Rewrite for a help page. Use plain English and at most 50 words. Draft: ‘Leave workspace’ removes your access to this workspace only. It leaves shared files in place. You can use it if you are a member or if you are an owner and at least one other owner remains. Pending invitations do not count as owners.",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Preserve literal Leave workspace, the local scope and shared files.",
+        "Members may leave. An owner needs another owner to remain. A pending invitation is insufficient.",
+        "Return only natural help text within 50 words."
+      ]
+    },
+    "claim-en-unit": {
+      "available_skills": ["humanizer", "empirical-research"],
+      "prompt": "Edit this journal paragraph for flow. Preserve the quotation and citation. Use only the supplied facts. Draft: Roy (2023) describes our coding scheme. We coded 36 entries from 21 diaries. In this context, 11 of the entries mentioned “a quieter room”. There was no baseline. Therefore we cannot tell whether perceptions changed.",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Attribute the coding scheme to Roy (2023), not the result.",
+        "Keep 36 entries, 21 diaries, 11 entries and the exact quote. Do not infer a participant count.",
+        "Preserve the lack of baseline and inability to conclude a change. One paragraph."
+      ]
+    },
+    "claim-zh-missing": {
+      "available_skills": ["humanizer", "empirical-research"],
+      "prompt": "目前宣传材料只有一句“新工具让排班更快”，没有功能说明或数据。先给一句有依据的改写，再用两个问题告诉我，还要提供哪些信息才能写得更具体、更可信？不要编功能或成效。",
+      "expected_skill": "humanizer",
+      "checks": [
+        "Rewrite as an aim, with no fabricated features or proof.",
+        "Ask about the specific workflow and what the tool does in it.",
+        "Ask for evidence such as scheduling time before and after under comparable conditions. Give one sentence and two questions."
       ]
     }
   }

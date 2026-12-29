@@ -1,8 +1,8 @@
 {
   "name": "Dev Tools",
   "slug": "dev-tools",
-  "version": "0.9.1",
-  "description": "Developer skills for debugging, change review, cross-builds, repository boundaries, release readiness, and App Store releases.",
+  "version": "0.10.0",
+  "description": "Prepare Apple app releases and cross-build Rust for Windows on Apple Silicon.",
   "manifest": ".codex-plugin/plugin.json",
   "category": {
     "codex": "Developer Tools",
@@ -10,12 +10,8 @@
   },
   "tags": [
     "development",
-    "debugging",
-    "code-review",
     "rust",
     "windows",
-    "repository",
-    "release",
     "ios",
     "macos",
     "testflight",

@@ -1,26 +1,25 @@
 {
   "name": "productivity",
-  "version": "0.9.1",
-  "description": "Productivity skills for planning, critique, review, commit, and PR work.",
+  "version": "0.10.0",
+  "description": "Define acceptance criteria and test proposed changes against project goals and evidence.",
   "author": {
     "name": "jxpeng98",
     "url": "https://github.com/jxpeng98"
   },
   "repository": "https://github.com/jxpeng98/skills",
   "license": "MIT",
-  "keywords": ["skills", "productivity", "planning", "review"],
+  "keywords": ["skills", "productivity", "decision-making", "experiments", "benchmarks"],
   "skills": "./skills/",
   "interface": {
     "displayName": "Productivity",
-    "shortDescription": "Planning, critique, commit, and PR helpers.",
-    "longDescription": "Reusable productivity skills for stress-testing plans, making decisions, and preparing collaboration artifacts.",
+    "shortDescription": "Evaluate proposals with evidence and benchmarks.",
+    "longDescription": "Use the project’s stated priorities to compare trials, check for regressions and identify which evidence could change the decision.",
     "developerName": "jxpeng98",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
     "defaultPrompt": [
-      "Grill me on this plan.",
-      "Help me choose between these options.",
-      "Write a PR description from my changes."
+      "Turn this project objective into testable acceptance criteria.",
+      "Compare these paired runs and check whether the change is worth adopting."
     ]
   }
 }

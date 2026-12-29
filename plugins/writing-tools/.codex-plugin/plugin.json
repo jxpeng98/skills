@@ -1,30 +1,26 @@
 {
   "name": "writing-tools",
-  "version": "0.9.1",
-  "description": "Writing skills for clarity, tone, humanization, general writing polish, academic writing coaching, protected-fact preservation, and summarization.",
+  "version": "0.10.0",
+  "description": "Improve paragraph flow, UI instructions and evidence reporting in Chinese and English.",
   "author": {
     "name": "jxpeng98",
     "url": "https://github.com/jxpeng98"
   },
   "repository": "https://github.com/jxpeng98/skills",
   "license": "MIT",
-  "keywords": ["skills", "writing", "editing", "humanizer", "academic-writing", "summarization"],
+  "keywords": ["skills", "writing", "editing", "humanizer", "academic-writing", "writing-coach"],
   "skills": "./skills/",
   "interface": {
     "displayName": "Writing Tools",
-    "shortDescription": "Editing, clarity, humanization, coaching, and summarization helpers.",
-    "longDescription": "Reusable writing skills for improving clarity, preserving meaning, coaching and polishing general or academic writing, protecting claims and evidence, making text sound more natural, and summarizing source material.",
+    "shortDescription": "Precise Chinese and English technical and academic editing.",
+    "longDescription": "Connect findings to limitations, clarify interface actions and preserve the scope of evidence, conditions and citations.",
     "developerName": "jxpeng98",
     "category": "Writing",
     "capabilities": ["Read", "Write"],
     "defaultPrompt": [
-      "Rewrite this for clarity.",
-      "Make this sound clearer and more human.",
-      "Polish this message for everyday clarity.",
-      "Coach this essay paragraph without changing my argument.",
-      "Diagnose and polish this academic paragraph while preserving my claims and evidence.",
-      "Polish this report section while preserving my evidence.",
-      "Summarize this material into decisions."
+      "Connect each finding to its limitation in this report.",
+      "Polish the English in this paper without changing the claims.",
+      "改写这段界面提示，保留按钮原名、操作条件和影响范围。"
     ]
   }
 }

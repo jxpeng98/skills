@@ -1,146 +1,63 @@
-# Content depth and clear layouts
+# Content and layout
 
-Read for a new deck, accompanying handout, or a requested improvement to substance,
-template, or visual hierarchy. Apply the relevant parts; preserve the user's slide count,
-format, style, and supplied design. A template reference conveys design; a file
-provided only as a source of facts does not automatically dictate the design.
+Use the audience's question to decide which evidence belongs on the slide.
+A file supplied for its facts only carries design constraints if the user
+also intends it as a template.
 
-## Establish the content before arranging it
+## Match the layout to the evidence
 
-Identify what this audience needs to understand or decide and what the sources
-actually support. Build a short internal outline linking each substantive slide
-to its point, concrete support, explanation, and source. This is a working aid,
-not an additional document the user must approve before creation continues.
-
-- A result needs its value, units, comparison base, time window, and relevant
-  uncertainty. Show why the comparison answers the slide's question.
-- A mechanism needs actors or components, the important steps, and the reason
-  those steps produce the outcome. A labelled example can make it understandable.
-- A comparison needs consistent dimensions and meaningful differences; describe
-  the cost, constraint, or failure case as well as the benefit.
-- A proposal needs the concrete action, its rationale and tradeoff, and any
-  supplied owner, timing, or acceptance condition. Mark unsupplied choices as
-  proposals, not approvals or commitments.
-
-Choose what serves this slide; do not require every slide to contain all four
-forms. An explanatory deck does not need an invented recommendation. Keep enough
-context for a reader unfamiliar with the source to understand the important terms
-and relationships. Technical depth can be an annotated example or causal sequence,
-not necessarily a numerical chart or more words.
-
-Order ideas by what the audience needs to know next. Introduce an unfamiliar term
-before relying on it, carry the same referent across slides, and show the step
-between evidence and conclusion. A worked example should explain its setup,
-important steps, and what the result demonstrates; do not just display an answer
-or code block. Use this where it helps learning, not as a required slide sequence.
-
-Write the explanation in natural target-language word order before shortening it
-for the page. Keep the actor, action, and the scope of conditions or negation clear.
-Preserve precise terms, but replace decorative abstractions with what actually
-happens. If compression removes a necessary relationship, restructure the page
-instead of leaving disconnected keywords or hiding the relationship in notes.
-
-Keep the argument's essential evidence, explanation, and qualification on the
-canvas. Speaker notes and appendices hold derivations, extra examples, or reading
-detail, not information needed to make the visible claim honest. Preserve source
-anchors such as document/table/page names in notes or appropriate source areas;
-keep essential caveats visible. Verify calculations against the source.
-
-When source material is insufficient, request the specific missing evidence if
-the task depends on it. Continue supported portions. For an authorized conceptual
-illustration, label it as an illustration; never disguise assumed data as results.
-Do not add generic benefits or fetch unrelated statistics to fill blank space.
-
-## Slides, speaker notes, and reading handouts
-
-Honor the requested deliverables and their different reading conditions:
-
-- **Slides:** show the claim or question, its essential support, and the relevant
-  qualification at presentation scale. Use a diagram, comparison, or annotated
-  example when it explains more clearly than prose; an asset still needs a clear
-  relationship to the point.
-- **Speaker notes:** add oral explanation, delivery cues, or supporting detail.
-  Notes are not automatically a student handout, and the spoken account must not
-  contradict or overstate the visible evidence.
-- **Reading handout:** make the selected topic understandable without a speaker.
-  Expand the steps compressed on slides into connected explanation, define terms
-  at the reader's level, and include a worked example or derivation where useful.
-  Retain source anchors, assumptions, and limits. Do not merely copy bullets,
-  screenshots, or cues such as "explain this here". If the user requests a printout
-  of the slides, preserve that output instead of turning it into a new textbook.
-
-For a teaching handout, include practice or an answer explanation when requested
-or useful for the learning purpose; do not invent assessment policy. Label invented
-teaching examples as illustrative, distinct from supplied results. Match any page
-or word limit by selecting and explaining the important content, not by shrinking
-type or leaving reasoning unfinished. Use reading-oriented headings, paragraphs,
-and page breaks; a slide grid is not automatically a readable document layout.
-
-When multiple outputs are requested, check their shared examples, quantities,
-terminology, conclusions, and caveats together. A handout may go deeper without
-adding unsupported claims. Do not create extra outputs for a slide-only request.
-
-## Define an actual template
-
-Use supplied masters, layouts, branding, and aspect ratio. For a new design,
-establish consistent margins, title position, type levels, content areas, source
-placement, and restrained color roles. Set these in reusable masters, styles, or
-layout components supported by the chosen tool, rather than drifting slide by slide.
-Choose a small set of layouts according to the evidence:
-
-| Content | Suitable composition | What makes it clear |
+| Slide purpose | Possible layout | What the audience needs to see |
 | --- | --- | --- |
-| Quantitative result | Chart plus a short interpretation | Label units, bases, time period, and the decisive comparison directly. |
-| Options or before/after | Aligned columns or a comparison table | Use the same dimensions and show the relevant tradeoff. |
-| Mechanism or workflow | Labelled sequence or native editable diagram | Make roles, inputs, transitions, and outputs understandable. |
-| Technical example | Code, equation, or screenshot with annotations | Highlight the exact behavior or relationship, not an unexplained asset. |
-| Decision or next step | Evidence-led recommendation or action list | Separate known facts, proposed choices, and unresolved dependencies. |
+| Report a finding | Chart with a takeaway title | Values, units, denominator, time window, comparison base and material uncertainty |
+| Compare options | Aligned columns or table | The same criteria for each option and the consequential tradeoff |
+| Explain a mechanism | Labelled sequence or editable diagram | Actors, transitions and why each step produces the next |
+| Teach a worked example | Annotated code, equation or image | Setup, key steps and what the result demonstrates |
+| Propose a decision | Action and rationale alongside tradeoffs | What is proposed, what is approved and any confirmed owner, timing or dependency |
 
-These are layout choices, not mandatory slide types. Avoid decorative cards,
-ornamental charts, or repeated equal-size blocks when the content has a different
-hierarchy. A cover can stay simple; it is not sufficient to validate a template.
+For a finding, title the slide with the strongest supported conclusion.
+For setup or definitions, name the specific topic or question. Introduce terms
+before the audience needs them. If a slide jumps from evidence to a conclusion,
+explain the missing step or qualify the claim. Preserve the actor, conditions
+and scope of negation when tightening prose.
 
-Populate representative layouts with real material, including the longest title
-and a dense comparison, chart, or technical example, before applying a new design
-throughout. Check hierarchy, wrapping, whitespace, and reading order at normal
-presentation scale. In a new 16:9 deck without a supplied style, roughly 32 pt
-titles and 20–24 pt body text are useful starting points, not universal limits;
-judge the actual script, screen, viewing distance, and information density.
-Use appropriate CJK fonts for Chinese. Do not shrink everything until it fits.
-First simplify the arrangement, remove repetition, or split a topic within the
-allowed slide count; retain decision-critical detail and qualifications.
+Keep critical evidence and caveats visible. Source anchors can go in a footer
+or notes. Check calculations against the original table, page or dataset.
+When evidence runs out, identify what is missing and continue with what is
+supported. Label illustrative examples clearly.
 
-## Example: replace an empty benefit with an explained finding
+### Worked example
 
-Illustrative source: a four-week pilot processed 80 cases; median handling time
-was 18 minutes before and 11 minutes during the pilot. Errors were 5 and 4 in the
-respective 80-case groups. Staff used a prefilled form; assignment was not random.
-These example values are not evidence for another deck.
+In an illustrative four-week pilot, staff used a prefilled form. Each group
+had 80 cases and assignment was non-random. Median handling time went from
+18 to 11 minutes. The groups recorded five and four errors respectively.
 
-Weak slide: **Efficiency improvements** — faster service, better quality,
-streamlined processes.
+A title such as **Median handling time fell from 18 to 11 minutes in the pilot**
+can sit above a paired comparison labelled in minutes. Show the group sizes,
+duration and non-random assignment. The design cannot isolate the effect of
+the form. Retain the error counts without claiming a reliable improvement in
+quality.
 
-Useful slide: **Median handling time fell from 18 to 11 minutes in the pilot**.
-Show the two comparable values with units and group sizes. Explain that the pilot
-used a prefilled form; do not claim it proved the cause of the reduction. Keep the
-four-week duration and non-random assignment visible. The error counts do not
-establish a reliable quality improvement; retain them as a limitation or on a
-relevant comparison slide rather than claiming "better quality".
+## Adapt the material to each requested output
 
-The improvement comes from the specific finding, comparison, mechanism context,
-and limits. It does not require a longer slogan or a denser wall of text.
+- Speaker notes can add a derivation, oral explanation or delivery cue.
+- A reading handout needs connected prose that works without slides. Define
+  terms, expand the reasoning behind compressed examples, and explain practice
+  answers where useful. Replace cues such as “discuss the chart” with the
+  relevant observation and its limits.
+- For multiple outputs, compare figures, measures, terms, assumptions and
+  conclusions against the same source. A handout may go deeper while retaining
+  the same factual limits.
 
-## Verify the substance and the rendered page
+## Test the design
 
-Read title and body together: can the audience identify the point, see its support,
-and understand the relationship without inventing missing steps? A slide that
-could fit an unrelated project unchanged probably needs specific evidence or
-should be removed. Check that the deck progresses without redundant summaries.
-For a reading handout, read it without the slides or speaker cues: can this reader
-follow the explanation and work through the example? Check any equations or
-calculations and cross-output consistency, not just coverage of topic headings.
+Preserve supplied masters, branding and aspect ratio. For a new design, use
+reusable styles or layouts for type hierarchy, alignment, spacing, colour and
+source placement. Test them at presentation scale with the longest real title
+and a dense table, chart or technical example. Check glyph coverage for the
+actual script, especially CJK text.
 
-Inspect rendered layouts for title/body/source hierarchy, understandable charts,
-legible labels, adequate contrast, missing glyphs, cropping, and overflow. Fix the
-affected content or layout and inspect again. Source review and a successful
-export alone do not establish visual quality.
+If a page is crowded, simplify the arrangement, cut repetition or split the
+topic within the allowed slide count. Keep decision-critical qualifications
+readable. Provide alt text or adjacent explanations for meaningful visuals.
+Inspect handouts at reading scale for page breaks, legibility and complete
+worked examples.
